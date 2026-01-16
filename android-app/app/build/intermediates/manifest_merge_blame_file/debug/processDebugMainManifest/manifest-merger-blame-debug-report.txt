@@ -1,0 +1,440 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tajwidmonitor"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Network Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:6:5-67
+12-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:7:5-79
+13-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:7:22-76
+14
+15    <!-- Audio Recording Permission -->
+16    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+16-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:10:5-71
+16-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:10:22-68
+17
+18    <!-- Storage Permissions for file upload -->
+19    <uses-permission
+19-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:13:5-14:38
+20        android:name="android.permission.READ_EXTERNAL_STORAGE"
+20-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:13:22-77
+21        android:maxSdkVersion="32" />
+21-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:14:9-35
+22    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+22-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:15:5-76
+22-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:15:22-73
+23    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+23-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:16:5-75
+23-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:16:22-72
+24
+25    <!-- Camera Permission for taking photos -->
+26    <uses-permission android:name="android.permission.CAMERA" />
+26-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:19:5-65
+26-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:19:22-62
+27
+28    <!-- Notification Permission for Android 13+ -->
+29    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+29-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:22:5-77
+29-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:22:22-74
+30
+31    <uses-feature
+31-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:24:5-85
+32        android:name="android.hardware.camera"
+32-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:24:19-57
+33        android:required="false" />
+33-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:24:58-82
+34    <uses-feature
+34-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:25:5-88
+35        android:name="android.hardware.microphone"
+35-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:25:19-61
+36        android:required="true" />
+36-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:25:62-85
+37
+38    <uses-permission android:name="android.permission.WAKE_LOCK" />
+38-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:5-68
+38-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:22-65
+39    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+39-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:5-81
+39-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:22-78
+40    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+40-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:5-77
+40-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:22-74
+41
+42    <permission
+42-->[androidx.core:core:1.13.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/69bba3829fc54a51c0122f5058119f5d/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+43        android:name="com.tajwidmonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+43-->[androidx.core:core:1.13.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/69bba3829fc54a51c0122f5058119f5d/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+44        android:protectionLevel="signature" />
+44-->[androidx.core:core:1.13.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/69bba3829fc54a51c0122f5058119f5d/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+45
+46    <uses-permission android:name="com.tajwidmonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+46-->[androidx.core:core:1.13.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/69bba3829fc54a51c0122f5058119f5d/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+46-->[androidx.core:core:1.13.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/69bba3829fc54a51c0122f5058119f5d/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+47
+48    <application
+48-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:27:5-63:19
+49        android:name="com.tajwidmonitor.TajwidMonitorApp"
+49-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:28:9-41
+50        android:allowBackup="true"
+50-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:29:9-35
+51        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+51-->[androidx.core:core:1.13.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/69bba3829fc54a51c0122f5058119f5d/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+52        android:dataExtractionRules="@xml/data_extraction_rules"
+52-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:30:9-65
+53        android:debuggable="true"
+54        android:enableOnBackInvokedCallback="true"
+54-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:38:9-51
+55        android:extractNativeLibs="false"
+56        android:fullBackupContent="@xml/backup_rules"
+56-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:31:9-54
+57        android:icon="@drawable/ic_launcher_foreground"
+57-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:32:9-56
+58        android:label="@string/app_name"
+58-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:33:9-41
+59        android:roundIcon="@drawable/ic_launcher_foreground"
+59-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:34:9-61
+60        android:supportsRtl="true"
+60-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:35:9-35
+61        android:theme="@style/Theme.TajwidMonitor"
+61-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:36:9-51
+62        android:usesCleartextTraffic="true" >
+62-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:37:9-44
+63        <activity
+63-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:41:9-49:20
+64            android:name="com.tajwidmonitor.MainActivity"
+64-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:42:13-41
+65            android:exported="true"
+65-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:43:13-36
+66            android:theme="@style/Theme.TajwidMonitor.Splash" >
+66-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:44:13-62
+67            <intent-filter>
+67-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:45:13-48:29
+68                <action android:name="android.intent.action.MAIN" />
+68-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:46:17-69
+68-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:46:25-66
+69
+70                <category android:name="android.intent.category.LAUNCHER" />
+70-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:47:17-77
+70-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:47:27-74
+71            </intent-filter>
+72        </activity>
+73
+74        <!-- WorkManager Provider (Standard initialization) -->
+75        <provider
+76            android:name="androidx.startup.InitializationProvider"
+76-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:53:13-67
+77            android:authorities="com.tajwidmonitor.androidx-startup"
+77-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:54:13-68
+78            android:exported="false" >
+78-->/home/nadhrew/monitoring-tajwid/android-app/app/src/main/AndroidManifest.xml:55:13-37
+79            <meta-data
+79-->[androidx.emoji2:emoji2:1.3.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/05823e42b3543d13bd6bf8825f220033/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+80-->[androidx.emoji2:emoji2:1.3.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/05823e42b3543d13bd6bf8825f220033/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+81                android:value="androidx.startup" />
+81-->[androidx.emoji2:emoji2:1.3.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/05823e42b3543d13bd6bf8825f220033/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/dee97b6da8b86347d9f84fdd32ac98b6/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+83-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/dee97b6da8b86347d9f84fdd32ac98b6/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
+84                android:value="androidx.startup" />
+84-->[androidx.lifecycle:lifecycle-process:2.8.4] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/dee97b6da8b86347d9f84fdd32ac98b6/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+86                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+87                android:value="androidx.startup" />
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+88        </provider>
+89
+90        <activity
+90-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+91            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+91-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+92            android:excludeFromRecents="true"
+92-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+93            android:exported="false"
+93-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+94            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+94-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+95        <!--
+96            Service handling Google Sign-In user revocation. For apps that do not integrate with
+97            Google Sign-In, this service will never be started.
+98        -->
+99        <service
+99-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+100            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+100-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+101            android:exported="true"
+101-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+102            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+102-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+103            android:visibleToInstantApps="true" />
+103-->[com.google.android.gms:play-services-auth:20.7.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/388cf186004f02d07519c6ecbe82deaa/transformed/play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+104
+105        <activity
+105-->[com.google.android.gms:play-services-base:18.0.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/9b0d8d88dd2475341af61cfc401be3f5/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+106            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+106-->[com.google.android.gms:play-services-base:18.0.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/9b0d8d88dd2475341af61cfc401be3f5/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+107            android:exported="false"
+107-->[com.google.android.gms:play-services-base:18.0.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/9b0d8d88dd2475341af61cfc401be3f5/transformed/play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+108            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+108-->[com.google.android.gms:play-services-base:18.0.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/9b0d8d88dd2475341af61cfc401be3f5/transformed/play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+109
+110        <meta-data
+110-->[com.google.android.gms:play-services-basement:18.2.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/c38ce19004f3cd011922c2c01461eeab/transformed/play-services-basement-18.2.0/AndroidManifest.xml:21:9-23:69
+111            android:name="com.google.android.gms.version"
+111-->[com.google.android.gms:play-services-basement:18.2.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/c38ce19004f3cd011922c2c01461eeab/transformed/play-services-basement-18.2.0/AndroidManifest.xml:22:13-58
+112            android:value="@integer/google_play_services_version" />
+112-->[com.google.android.gms:play-services-basement:18.2.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/c38ce19004f3cd011922c2c01461eeab/transformed/play-services-basement-18.2.0/AndroidManifest.xml:23:13-66
+113
+114        <service
+114-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:39:9-45:35
+115            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+115-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:40:13-88
+116            android:directBootAware="false"
+116-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:41:13-44
+117            android:enabled="@bool/enable_system_alarm_service_default"
+117-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:42:13-72
+118            android:exported="false" />
+118-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:43:13-37
+119        <service
+119-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:46:9-52:35
+120            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+120-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:47:13-84
+121            android:directBootAware="false"
+121-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:48:13-44
+122            android:enabled="@bool/enable_system_job_service_default"
+122-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:49:13-70
+123            android:exported="true"
+123-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:50:13-36
+124            android:permission="android.permission.BIND_JOB_SERVICE" />
+124-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:51:13-69
+125        <service
+125-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:53:9-59:35
+126            android:name="androidx.work.impl.foreground.SystemForegroundService"
+126-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:54:13-81
+127            android:directBootAware="false"
+127-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:55:13-44
+128            android:enabled="@bool/enable_system_foreground_service_default"
+128-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:56:13-77
+129            android:exported="false" />
+129-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:57:13-37
+130
+131        <receiver
+131-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:61:9-66:35
+132            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+132-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:62:13-88
+133            android:directBootAware="false"
+133-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:63:13-44
+134            android:enabled="true"
+134-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:64:13-35
+135            android:exported="false" />
+135-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:65:13-37
+136        <receiver
+136-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:67:9-77:20
+137            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+137-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:68:13-106
+138            android:directBootAware="false"
+138-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:69:13-44
+139            android:enabled="false"
+139-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:70:13-36
+140            android:exported="false" >
+140-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:71:13-37
+141            <intent-filter>
+141-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:73:13-76:29
+142                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+142-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:17-87
+142-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:25-84
+143                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+143-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:17-90
+143-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:25-87
+144            </intent-filter>
+145        </receiver>
+146        <receiver
+146-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:78:9-88:20
+147            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+147-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:79:13-104
+148            android:directBootAware="false"
+148-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:80:13-44
+149            android:enabled="false"
+149-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:81:13-36
+150            android:exported="false" >
+150-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:82:13-37
+151            <intent-filter>
+151-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:84:13-87:29
+152                <action android:name="android.intent.action.BATTERY_OKAY" />
+152-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:17-77
+152-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:25-74
+153                <action android:name="android.intent.action.BATTERY_LOW" />
+153-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:17-76
+153-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:25-73
+154            </intent-filter>
+155        </receiver>
+156        <receiver
+156-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:89:9-99:20
+157            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+157-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:90:13-104
+158            android:directBootAware="false"
+158-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:91:13-44
+159            android:enabled="false"
+159-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:92:13-36
+160            android:exported="false" >
+160-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:93:13-37
+161            <intent-filter>
+161-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:95:13-98:29
+162                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+162-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:17-83
+162-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:25-80
+163                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+163-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:17-82
+163-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:25-79
+164            </intent-filter>
+165        </receiver>
+166        <receiver
+166-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:100:9-109:20
+167            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+167-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:101:13-103
+168            android:directBootAware="false"
+168-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:102:13-44
+169            android:enabled="false"
+169-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:103:13-36
+170            android:exported="false" >
+170-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:104:13-37
+171            <intent-filter>
+171-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:106:13-108:29
+172                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+172-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:17-79
+172-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:25-76
+173            </intent-filter>
+174        </receiver>
+175        <receiver
+175-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:110:9-121:20
+176            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+176-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:111:13-88
+177            android:directBootAware="false"
+177-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:112:13-44
+178            android:enabled="false"
+178-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:113:13-36
+179            android:exported="false" >
+179-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:114:13-37
+180            <intent-filter>
+180-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:116:13-120:29
+181                <action android:name="android.intent.action.BOOT_COMPLETED" />
+181-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:17-79
+181-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:25-76
+182                <action android:name="android.intent.action.TIME_SET" />
+182-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:17-73
+182-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:25-70
+183                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+183-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:17-81
+183-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:25-78
+184            </intent-filter>
+185        </receiver>
+186        <receiver
+186-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:122:9-131:20
+187            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+187-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:123:13-99
+188            android:directBootAware="false"
+188-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:124:13-44
+189            android:enabled="@bool/enable_system_alarm_service_default"
+189-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:125:13-72
+190            android:exported="false" >
+190-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:126:13-37
+191            <intent-filter>
+191-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:128:13-130:29
+192                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+192-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:17-98
+192-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:25-95
+193            </intent-filter>
+194        </receiver>
+195        <receiver
+195-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:132:9-142:20
+196            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+196-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:133:13-78
+197            android:directBootAware="false"
+197-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:134:13-44
+198            android:enabled="true"
+198-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:135:13-35
+199            android:exported="true"
+199-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:136:13-36
+200            android:permission="android.permission.DUMP" >
+200-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:137:13-57
+201            <intent-filter>
+201-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:139:13-141:29
+202                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+202-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:17-88
+202-->[androidx.work:work-runtime:2.9.0] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/38359ca9083839a0651dfe9acd9df5f7/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:25-85
+203            </intent-filter>
+204        </receiver>
+205
+206        <activity
+206-->[androidx.compose.ui:ui-test-manifest:1.6.8] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/95e4d26a19dde37bf16d9a9f12ae8af5/transformed/ui-test-manifest-1.6.8/AndroidManifest.xml:23:9-25:39
+207            android:name="androidx.activity.ComponentActivity"
+207-->[androidx.compose.ui:ui-test-manifest:1.6.8] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/95e4d26a19dde37bf16d9a9f12ae8af5/transformed/ui-test-manifest-1.6.8/AndroidManifest.xml:24:13-63
+208            android:exported="true" />
+208-->[androidx.compose.ui:ui-test-manifest:1.6.8] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/95e4d26a19dde37bf16d9a9f12ae8af5/transformed/ui-test-manifest-1.6.8/AndroidManifest.xml:25:13-36
+209        <activity
+209-->[androidx.compose.ui:ui-tooling-android:1.6.8] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/35990b8cd979fae2723974c2e09e9bcc/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+210            android:name="androidx.compose.ui.tooling.PreviewActivity"
+210-->[androidx.compose.ui:ui-tooling-android:1.6.8] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/35990b8cd979fae2723974c2e09e9bcc/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+211            android:exported="true" />
+211-->[androidx.compose.ui:ui-tooling-android:1.6.8] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/35990b8cd979fae2723974c2e09e9bcc/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+212
+213        <service
+213-->[androidx.room:room-runtime:2.6.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/6de9bf8bc1ef07f3f998ec8ac66a2aa0/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+214            android:name="androidx.room.MultiInstanceInvalidationService"
+214-->[androidx.room:room-runtime:2.6.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/6de9bf8bc1ef07f3f998ec8ac66a2aa0/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+215            android:directBootAware="true"
+215-->[androidx.room:room-runtime:2.6.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/6de9bf8bc1ef07f3f998ec8ac66a2aa0/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+216            android:exported="false" />
+216-->[androidx.room:room-runtime:2.6.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/6de9bf8bc1ef07f3f998ec8ac66a2aa0/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+217
+218        <receiver
+218-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+219            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+219-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+220            android:directBootAware="false"
+220-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+221            android:enabled="true"
+221-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+222            android:exported="true"
+222-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+223            android:permission="android.permission.DUMP" >
+223-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+224            <intent-filter>
+224-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+225                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+225-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+225-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+226            </intent-filter>
+227            <intent-filter>
+227-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+228                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+229            </intent-filter>
+230            <intent-filter>
+230-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+231                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+231-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+231-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+232            </intent-filter>
+233            <intent-filter>
+233-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+234                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+234-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+234-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/cd6d395637b4c03cf09fbecef78cf990/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+235            </intent-filter>
+236        </receiver>
+237    </application>
+238
+239</manifest>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Upload Dokumen Screen</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f21",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* iOS Safe Area Support */
+        .safe-pb {
+            padding-bottom: env(safe-area-inset-bottom, 24px);
+        }
+        /* Custom Scrollbar hide for clean UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased flex flex-col h-screen overflow-hidden relative selection:bg-primary/20">
+<!-- Subtle Islamic Geometric Pattern Background -->
+<div class="absolute inset-0 z-0 pointer-events-none opacity-[0.03] dark:opacity-[0.05]" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAngEN5-BEM8VSUMrshlFfAICRrZR-Prcm2QGqLF4VX_IFOVoMLsXP77xC1kP06Ji__GU-7nMdQwxUxnhxESd__ud88YSejUKs5WfFUHWuyQZnfKKg2aMTtGGJ4GZNf4apHs3lFXUx8NwzB6FiwVaCQHiQre_38SXk9pmmKniRC-eHNbULThCWfT8mPm0HDP1dY0FrgjEI8gitjuKUuHekE2a7SwlD-asGEnWYMCaPUnMk-kGPReQLTGrBb7dS_A3OvtumZNlFF_SU");'>
+</div>
+<!-- Top App Bar -->
+<header class="flex-none px-4 py-4 flex items-center justify-between bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm z-30 sticky top-0">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 active:scale-95 transition-all text-slate-800 dark:text-white">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight text-slate-900 dark:text-white">Upload Dokumen</h1>
+<div class="size-10"></div> <!-- Spacer for optical centering -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-5 pb-32 no-scrollbar z-10">
+<!-- Context Banner -->
+<div class="mt-2 mb-6">
+<div class="flex items-start gap-3 rounded-2xl bg-primary/10 p-4 border border-primary/5 shadow-sm">
+<div class="rounded-full bg-primary/20 p-1 shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">info</span>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-primary text-base font-bold leading-tight">Informasi Upload</p>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-relaxed">
+                        Silakan unggah bukti pembayaran SPP bulan ini (Santri) atau sertifikat kompetensi (Guru).
+                    </p>
+</div>
+</div>
+</div>
+<!-- Image Picker / Drop Zone (Empty State) -->
+<div class="mb-6">
+<label class="relative flex flex-col items-center justify-center w-full h-56 rounded-[2rem] border-2 border-dashed border-primary/30 bg-white/50 dark:bg-white/5 hover:bg-primary/5 hover:border-primary transition-all cursor-pointer group overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col items-center justify-center pt-5 pb-6 z-10 px-4 text-center">
+<div class="size-16 mb-4 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 32px;">add_a_photo</span>
+</div>
+<p class="mb-2 text-base font-bold text-slate-900 dark:text-white">Ambil Foto atau Pilih File</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Format JPG, PNG atau PDF (Max 5MB)</p>
+</div>
+<input class="hidden" type="file"/>
+</label>
+</div>
+<!-- Divider with Label -->
+<div class="flex items-center gap-4 my-6 opacity-60">
+<div class="h-px bg-slate-200 dark:bg-slate-700 flex-1"></div>
+<span class="text-xs font-semibold text-slate-400 uppercase tracking-widest">Preview</span>
+<div class="h-px bg-slate-200 dark:bg-slate-700 flex-1"></div>
+</div>
+<!-- Preview Card (Simulating Selected State) -->
+<div class="group relative overflow-hidden rounded-[1.5rem] bg-white dark:bg-slate-800 p-3 shadow-md border border-slate-100 dark:border-slate-700 transition-all hover:shadow-lg">
+<div class="flex items-center gap-4">
+<div class="relative size-20 shrink-0 overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-700">
+<img alt="Document Thumbnail" class="h-full w-full object-cover" data-alt="Thumbnail of a receipt document placed on a table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfkltZYGELXpi2HfLNt4gmXGmX_G9RkQoZ7nEQxtqSattYAdSou264o66fda9d9owwI6yHLE4q9tLSuJIwi-Hx4Y5YT6Osdskq728tkgaXfJpnbKYuirKLikQSalqFWXkNYM2RzmdcLuWRVz29tJAVLk5RdrE6xiKerl7s0bXcht_vt3phQgtDzYM-ZChdYs5a4j9JWu4EwguK4xUYkbA8b3BHTHQr6awskshxhA4FJ8dr0j7-El7hkaNVtVHbtBFru-DOBUPb_To"/>
+<!-- Overlay for image type icon -->
+<div class="absolute inset-0 flex items-center justify-center bg-black/20">
+<span class="material-symbols-outlined text-white drop-shadow-md" style="font-size: 24px;">image</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-1 min-w-0 pr-2">
+<p class="truncate text-base font-bold text-slate-900 dark:text-white">struk_pembayaran_jan.jpg</p>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center rounded-full bg-green-100 dark:bg-green-900/30 px-2 py-0.5 text-xs font-bold text-primary dark:text-green-400">
+                            Siap Kirim
+                         </span>
+<span class="text-xs text-slate-500 dark:text-slate-400">2.4 MB</span>
+</div>
+</div>
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full bg-red-50 text-red-500 hover:bg-red-100 active:bg-red-200 dark:bg-red-900/20 dark:text-red-400 dark:hover:bg-red-900/40 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">delete</span>
+</button>
+</div>
+</div>
+<!-- Input Fields (Notes) -->
+<div class="mt-6">
+<label class="mb-2 block text-sm font-bold text-slate-900 dark:text-white">
+                Catatan Tambahan <span class="text-slate-400 font-normal">(Opsional)</span>
+</label>
+<div class="relative">
+<textarea class="block w-full resize-none rounded-2xl border-0 bg-white dark:bg-slate-800 p-4 text-base text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-200 dark:ring-slate-700 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6 min-h-[120px]" placeholder="Tulis deskripsi singkat dokumen jika diperlukan..."></textarea>
+<div class="absolute bottom-3 right-3 pointer-events-none">
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-600" style="font-size: 18px;">edit_note</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 safe-pb shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<div class="p-4">
+<button class="flex w-full items-center justify-center gap-2 rounded-full bg-primary py-4 px-6 text-base font-bold text-white shadow-lg shadow-primary/25 transition-transform active:scale-[0.98] hover:shadow-xl hover:shadow-primary/30">
+<span>Kirim Dokumen</span>
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

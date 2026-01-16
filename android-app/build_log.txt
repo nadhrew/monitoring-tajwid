@@ -1,0 +1,311 @@
+Initialized native services in: /home/nadhrew/.gradle/native
+Initialized jansi services in: /home/nadhrew/.gradle/native
+Removing 0 daemon stop events from registry
+Starting a Gradle Daemon, 2 busy Daemons could not be reused, use --status for details
+Starting process 'Gradle build daemon'. Working directory: /home/nadhrew/.gradle/daemon/9.0-milestone-1 Command: /usr/lib/jvm/java-17-openjdk-amd64/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED -Xmx2048m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -cp /home/nadhrew/.gradle/wrapper/dists/gradle-9.0-milestone-1-bin/3vdepk4s12bybhohyuvjcm1bd/gradle-9.0-milestone-1/lib/gradle-daemon-main-9.0.jar -javaagent:/home/nadhrew/.gradle/wrapper/dists/gradle-9.0-milestone-1-bin/3vdepk4s12bybhohyuvjcm1bd/gradle-9.0-milestone-1/lib/agents/gradle-instrumentation-agent-9.0.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.0-milestone-1
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 8.027 secs.
+The client will now receive all logging from the daemon (pid: 12637). The daemon log file: /home/nadhrew/.gradle/daemon/9.0-milestone-1/daemon-12637.out.log
+Starting build in new daemon [memory: 2 GiB]
+Using 4 worker leases.
+Received JVM installation metadata from '/usr/lib/jvm/java-17-openjdk-amd64': {JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64, JAVA_VERSION=17.0.16, JAVA_VENDOR=Ubuntu, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.16+8-Ubuntu-0ubuntu124.04.1, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.16+8-Ubuntu-0ubuntu124.04.1, VM_VENDOR=Ubuntu, OS_ARCH=amd64}
+Reusing configuration cache.
+Watching the file system is configured to be enabled if available
+Now considering [/home/nadhrew/monitoring-tajwid/android-app] as hierarchies to watch
+File system watching is active
+Using local directory build cache for the root build (location = /home/nadhrew/.gradle/caches/build-cache-1, remove unused entries = after 7 days).
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:generateDebugBuildConfig', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:kspDebugKotlin', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:desugarDebugFileDependencies', task ':app:hiltAggregateDepsDebug', task ':app:hiltJavaCompileDebug', task ':app:transformDebugClassesWithAsm', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeDebugStartupProfile', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:preBuild (Thread[Execution worker,5,main]) started.
+:app:preBuild (Thread[included builds,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[included builds,5,main]) started.
+:app:preDebugBuild (Thread[included builds,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[included builds,5,main]) started.
+Resolve mutations for :app:generateDebugBuildConfig (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[Execution worker,5,main]) started.
+Resolve mutations for :app:generateDebugResValues (Thread[Execution worker Thread 3,5,main]) started.
+:app:checkDebugAarMetadata (Thread[Execution worker,5,main]) started.
+:app:generateDebugResValues (Thread[Execution worker Thread 3,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[included builds,5,main]) started.
+:app:generateDebugBuildConfig (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[included builds,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[included builds,5,main]) started.
+
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+Build cache key for task ':app:generateDebugBuildConfig' is c4db1c6aff0a8365e3939252def767f4
+Skipping task ':app:generateDebugBuildConfig' as it is up-to-date.
+Resolve mutations for :app:javaPreCompileDebug (Thread[Execution worker Thread 2,5,main]) started.
+:app:javaPreCompileDebug (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Build cache key for task ':app:generateDebugResValues' is f09711cd60ab6103a97e468334df7577
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[Execution worker Thread 3,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[included builds,5,main]) started.
+:app:generateDebugResources (Thread[included builds,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Build cache key for task ':app:generateDebugResources' is 4c35d280793bff354be95a3b48df366b
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+Resolve mutations for :app:mergeDebugResources (Thread[included builds,5,main]) started.
+:app:mergeDebugResources (Thread[included builds,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Build cache key for task ':app:javaPreCompileDebug' is ad4d870c0505f9847252268dbfd33d87
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+:app:packageDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Build cache key for task ':app:packageDebugResources' is e42bbbb1f77ec005f608cc798d91be7a
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+:app:parseDebugLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Build cache key for task ':app:parseDebugLocalResources' is d57f76519f163f6848bbb4678dd6b22a
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[Execution worker Thread 2,5,main]) started.
+:app:extractDeepLinksDebug (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Build cache key for task ':app:extractDeepLinksDebug' is 232bc081c68f142e485301f631d46f34
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[Execution worker Thread 2,5,main]) started.
+:app:processDebugMainManifest (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:mergeDebugShaders (Thread[Execution worker Thread 3,5,main]) started.
+:app:mergeDebugShaders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:desugarDebugFileDependencies (Thread[Execution worker,5,main]) started.
+:app:desugarDebugFileDependencies (Thread[Execution worker,5,main]) started.
+
+> Task :app:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':app:mergeDebugShaders' because:
+  Simple merging task
+Skipping task ':app:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :app:compileDebugShaders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Build cache key for task ':app:mergeDebugResources' is 5f398b2fb618301ec530fece33066092
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+:app:compileDebugShaders (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :app:checkDebugDuplicateClasses (Thread[included builds,5,main]) started.
+:app:checkDebugDuplicateClasses (Thread[included builds,5,main]) started.
+
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+Build cache key for task ':app:desugarDebugFileDependencies' is 5e013f7ddc81c7beaf1432b1c68173ed
+Skipping task ':app:desugarDebugFileDependencies' as it is up-to-date.
+Resolve mutations for :app:mergeDebugStartupProfile (Thread[Execution worker,5,main]) started.
+:app:mergeDebugStartupProfile (Thread[Execution worker,5,main]) started.
+
+> Task :app:mergeDebugStartupProfile UP-TO-DATE
+Caching disabled for task ':app:mergeDebugStartupProfile' because:
+  Simple merging task
+Skipping task ':app:mergeDebugStartupProfile' as it is up-to-date.
+Resolve mutations for :app:mergeDebugJniLibFolders (Thread[Execution worker,5,main]) started.
+:app:mergeDebugJniLibFolders (Thread[Execution worker,5,main]) started.
+
+> Task :app:compileDebugShaders NO-SOURCE
+Skipping task ':app:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :app:generateDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+:app:generateDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':app:mergeDebugJniLibFolders' because:
+  Simple merging task
+Skipping task ':app:mergeDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :app:mergeDebugNativeLibs (Thread[Execution worker,5,main]) started.
+Resolve mutations for :app:mergeDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+:app:mergeDebugAssets (Thread[Execution worker,5,main]) started.
+:app:mergeDebugNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:processDebugMainManifest
+Build cache key for task ':app:processDebugMainManifest' is e92252e7c019ff421f163fcb38118691
+Task ':app:processDebugMainManifest' is not up-to-date because:
+  Value of input property 'optionalFeatures' has changed for task ':app:processDebugMainManifest'
+Loaded cache entry for task ':app:processDebugMainManifest' with cache key e92252e7c019ff421f163fcb38118691
+
+> Task :app:processDebugMainManifest FROM-CACHE
+Resolve mutations for :app:processDebugManifest (Thread[Execution worker Thread 2,5,main]) started.
+:app:processDebugManifest (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugManifest FROM-CACHE
+Build cache key for task ':app:processDebugManifest' is dc7d85369a57943503cae160135b930e
+Task ':app:processDebugManifest' is not up-to-date because:
+  Input property 'mainMergedManifest' file /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/merged_manifest/debug/processDebugMainManifest/AndroidManifest.xml has changed.
+Loaded cache entry for task ':app:processDebugManifest' with cache key dc7d85369a57943503cae160135b930e
+Resolve mutations for :app:processDebugManifestForPackage (Thread[Execution worker Thread 2,5,main]) started.
+:app:processDebugManifestForPackage (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugManifestForPackage FROM-CACHE
+Build cache key for task ':app:processDebugManifestForPackage' is 0f8b1b3187721bdf6a649cb8d317d64f
+Task ':app:processDebugManifestForPackage' is not up-to-date because:
+  Input property 'mergedManifests' file /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/merged_manifests/debug/processDebugManifest/AndroidManifest.xml has changed.
+Loaded cache entry for task ':app:processDebugManifestForPackage' with cache key 0f8b1b3187721bdf6a649cb8d317d64f
+Resolve mutations for :app:processDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+:app:processDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Simple merging task
+Skipping task ':app:mergeDebugAssets' as it is up-to-date.
+Resolve mutations for :app:compressDebugAssets (Thread[Execution worker,5,main]) started.
+:app:compressDebugAssets (Thread[Execution worker,5,main]) started.
+
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugDuplicateClasses' as it is up-to-date.
+Resolve mutations for :app:mergeExtDexDebug (Thread[included builds,5,main]) started.
+:app:mergeExtDexDebug (Thread[included builds,5,main]) started.
+
+> Task :app:compressDebugAssets UP-TO-DATE
+Build cache key for task ':app:compressDebugAssets' is 73f1fe32e0387d5a925ab0e0304ddd46
+Skipping task ':app:compressDebugAssets' as it is up-to-date.
+Resolve mutations for :app:mergeLibDexDebug (Thread[Execution worker,5,main]) started.
+:app:mergeLibDexDebug (Thread[Execution worker,5,main]) started.
+
+> Task :app:mergeDebugNativeLibs
+Caching disabled for task ':app:mergeDebugNativeLibs' because:
+  Caching has been disabled for the task
+Skipping task ':app:mergeDebugNativeLibs' as it is up-to-date.
+
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+Resolve mutations for :app:stripDebugDebugSymbols (Thread[Execution worker Thread 3,5,main]) started.
+:app:stripDebugDebugSymbols (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+Caching disabled for task ':app:stripDebugDebugSymbols' because:
+  Caching has been disabled for the task
+Skipping task ':app:stripDebugDebugSymbols' as it is up-to-date.
+Resolve mutations for :app:validateSigningDebug (Thread[Execution worker Thread 3,5,main]) started.
+:app:validateSigningDebug (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeLibDexDebug UP-TO-DATE
+Build cache key for task ':app:mergeLibDexDebug' is 5e5dd08e477f2d70fa9faa4da3aec67a
+Skipping task ':app:mergeLibDexDebug' as it is up-to-date.
+Resolve mutations for :app:writeDebugAppMetadata (Thread[Execution worker,5,main]) started.
+:app:writeDebugAppMetadata (Thread[Execution worker,5,main]) started.
+
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+Caching disabled for task ':app:writeDebugAppMetadata' because:
+  Caching has been disabled for the task
+Skipping task ':app:writeDebugAppMetadata' as it is up-to-date.
+Resolve mutations for :app:writeDebugSigningConfigVersions (Thread[Execution worker,5,main]) started.
+:app:writeDebugSigningConfigVersions (Thread[Execution worker,5,main]) started.
+
+> Task :app:validateSigningDebug UP-TO-DATE
+Caching disabled for task ':app:validateSigningDebug' because:
+  Caching has been disabled for the task
+Skipping task ':app:validateSigningDebug' as it is up-to-date.
+
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+Caching disabled for task ':app:writeDebugSigningConfigVersions' because:
+  Caching has been disabled for the task
+Skipping task ':app:writeDebugSigningConfigVersions' as it is up-to-date.
+
+> Task :app:mergeExtDexDebug
+Build cache key for DexingNoClasspathTransform: /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/7e3c4b6c81156a205cd84e54671be3eb/transformed/material-icons-extended-release-runtime.jar is 71783ca3ef75a9d9610ba36f1c421aa2
+Running dexing transform non-incrementally for '/home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/7e3c4b6c81156a205cd84e54671be3eb/transformed/material-icons-extended-release-runtime.jar'
+
+> Task :app:processDebugResources FAILED
+Build cache key for task ':app:processDebugResources' is a5f9c2cf7ede1a8050b080dbc153b7a1
+Task ':app:processDebugResources' is not up-to-date because:
+  Task has failed previously.
+The input changes require a full rebuild for incremental task ':app:processDebugResources'.
+AAPT2 aapt2-8.5.2-11315950-linux Daemon #0: starting
+Android resource linking failed:
+process = AAPT2 aapt2-8.5.2-11315950-linux Daemon #0:
+command = /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/bb4498d64005eb2d45bcbf7e5557ed7d/transformed/aapt2-8.5.2-11315950-linux/aapt2 link -I\
+        /home/nadhrew/Android/Sdk/platforms/android-34/android.jar\
+        --manifest\
+        /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/packaged_manifests/debug/processDebugManifestForPackage/AndroidManifest.xml\
+        -o\
+        /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/processed_res/debug/processDebugResources/out/resources-debug.ap_\
+        -R\
+        @/home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/incremental/processDebugResources/resources-list-for-resources-debug.ap_.txt\
+        --auto-add-overlay\
+        --custom-package\
+        com.tajwidmonitor\
+        -0\
+        apk\
+        --output-text-symbols\
+        /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/runtime_symbol_list/debug/processDebugResources/R.txt\
+        --no-version-vectors\
+        --proguard-minimal-keep-rules\
+        --no-proguard-location-reference\
+        --emit-ids\
+        /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/stable_resource_ids_file/debug/processDebugResources/stableIds.txt
+Path is not watched: /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/armeabi-v7a
+Path is not watched: /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib
+Path is not watched: /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/arm64-v8a
+Path is not watched: /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/x86_64
+Path is not watched: /home/nadhrew/monitoring-tajwid/android-app/app/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/x86
+AAPT2 aapt2-8.5.2-11315950-linux Daemon #0: shutdown
+
+> Task :app:mergeExtDexDebug
+Invalidating in-memory cache of /home/nadhrew/.gradle/caches/9.0-milestone-1/fileHashes/fileHashes.bin
+Invalidating in-memory cache of /home/nadhrew/.gradle/caches/9.0-milestone-1/fileHashes/resourceHashesCache.bin
+Invalidating in-memory cache of /home/nadhrew/.gradle/caches/journal-1/file-access.bin
+Stored cache entry for DexingNoClasspathTransform: /home/nadhrew/.gradle/caches/9.0-milestone-1/transforms/7e3c4b6c81156a205cd84e54671be3eb/transformed/material-icons-extended-release-runtime.jar with cache key 71783ca3ef75a9d9610ba36f1c421aa2
+Build cache key for task ':app:mergeExtDexDebug' is 17489f54ed9042e863cada5d99f261fc
+Task ':app:mergeExtDexDebug' is not up-to-date because:
+  No history is available.
+Loaded cache entry for task ':app:mergeExtDexDebug' with cache key 17489f54ed9042e863cada5d99f261fc
+Invalidating in-memory cache of /home/nadhrew/monitoring-tajwid/android-app/.gradle/9.0-milestone-1/executionHistory/executionHistory.bin
+Invalidating in-memory cache of /home/nadhrew/monitoring-tajwid/android-app/.gradle/buildOutputCleanup/outputFiles.bin
+
+> Task :app:mergeExtDexDebug FROM-CACHE
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugResources'.
+> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
+   > Android resource linking failed
+     com.tajwidmonitor.app-mergeDebugResources-65:/values/values.xml:441: error: resource drawable/ic_launcher_foreground (aka com.tajwidmonitor:drawable/ic_launcher_foreground) not found.
+     com.tajwidmonitor.app-mergeDebugResources-65:/values/values.xml:441: error: resource drawable/ic_launcher_foreground (aka com.tajwidmonitor:drawable/ic_launcher_foreground) not found.
+     error: failed linking references.
+
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5m 15s
+29 actionable tasks: 1 executed, 4 from cache, 24 up-to-date
+Configuration cache entry reused.

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Buat Tugas Guru</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf23",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetic */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: rgba(23, 207, 35, 0.3);
+            border-radius: 20px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-slate-100">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-white/50 dark:bg-black/20 shadow-xl min-[450px]:min-h-[800px] min-[450px]:my-8 min-[450px]:rounded-2xl">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-20 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md p-4 pb-2 justify-between border-b border-gray-200 dark:border-gray-800">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Buat Tugas Baru</h2>
+</div>
+<!-- Main Content Scroll Area -->
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Section: Target -->
+<div class="px-5 pt-6 pb-2">
+<h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">groups</span>
+                    Target
+                </h3>
+<!-- Halaqoh Select -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-medium leading-normal">Pilih Halaqoh</label>
+<div class="relative">
+<select class="appearance-none w-full bg-white dark:bg-[#1a2e1b] border border-gray-200 dark:border-gray-700 text-slate-900 dark:text-white rounded-xl h-14 px-4 pr-10 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-base">
+<option disabled="" selected="" value="">Pilih Grup Halaqoh...</option>
+<option value="1">Halaqoh A - Pagi</option>
+<option value="2">Halaqoh B - Sore</option>
+<option value="3">Halaqoh C - Tahfidz</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<div class="h-px bg-gray-200 dark:bg-gray-800 mx-5 my-2"></div>
+<!-- Section: Materi Hafalan -->
+<div class="px-5 py-4">
+<h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">menu_book</span>
+                    Materi Hafalan
+                </h3>
+<!-- Surah Select -->
+<div class="flex flex-col gap-2 mb-4">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-medium leading-normal">Surah</label>
+<div class="relative">
+<select class="appearance-none w-full bg-white dark:bg-[#1a2e1b] border border-gray-200 dark:border-gray-700 text-slate-900 dark:text-white rounded-xl h-14 px-4 pr-10 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-base">
+<option disabled="" selected="" value="">Pilih Surah...</option>
+<option value="1">Al-Fatihah</option>
+<option value="67">Al-Mulk</option>
+<option value="36">Ya-Sin</option>
+<option value="18">Al-Kahfi</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-primary">
+<span class="material-symbols-outlined">search</span>
+</div>
+</div>
+</div>
+<!-- Ayat Inputs -->
+<div class="flex gap-4">
+<label class="flex flex-col min-w-0 flex-1 gap-2">
+<span class="text-slate-900 dark:text-slate-100 text-sm font-medium leading-normal">Dari Ayat</span>
+<input class="w-full bg-white dark:bg-[#1a2e1b] border border-gray-200 dark:border-gray-700 text-slate-900 dark:text-white rounded-xl h-14 px-4 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-base text-center font-semibold placeholder:text-gray-400" placeholder="1" type="number"/>
+</label>
+<div class="flex items-center justify-center pt-7 text-gray-400">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+<label class="flex flex-col min-w-0 flex-1 gap-2">
+<span class="text-slate-900 dark:text-slate-100 text-sm font-medium leading-normal">Sampai Ayat</span>
+<input class="w-full bg-white dark:bg-[#1a2e1b] border border-gray-200 dark:border-gray-700 text-slate-900 dark:text-white rounded-xl h-14 px-4 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-base text-center font-semibold placeholder:text-gray-400" placeholder="10" type="number"/>
+</label>
+</div>
+</div>
+<div class="h-px bg-gray-200 dark:bg-gray-800 mx-5 my-2"></div>
+<!-- Section: Tenggat Waktu -->
+<div class="px-5 py-4">
+<h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+                    Tenggat Waktu
+                </h3>
+<!-- Deadline Picker -->
+<button class="w-full flex items-center gap-4 bg-white dark:bg-[#1a2e1b] border border-gray-200 dark:border-gray-700 px-4 h-16 rounded-xl justify-between group active:scale-[0.99] transition-transform">
+<div class="flex flex-col items-start">
+<span class="text-xs text-gray-500 dark:text-gray-400">Batas Pengumpulan</span>
+<span class="text-slate-900 dark:text-white text-base font-semibold">Senin, 12 Okt • 17:00</span>
+</div>
+<div class="shrink-0 size-10 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+</div>
+</button>
+</div>
+<!-- Section: Catatan (Optional) -->
+<div class="px-5 py-4">
+<label class="flex flex-col gap-2">
+<span class="text-slate-900 dark:text-slate-100 text-sm font-medium leading-normal">Catatan Tambahan (Opsional)</span>
+<textarea class="w-full bg-white dark:bg-[#1a2e1b] border border-gray-200 dark:border-gray-700 text-slate-900 dark:text-white rounded-xl p-4 min-h-[100px] focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all text-base resize-none placeholder:text-gray-400" placeholder="Contoh: Perhatikan hukum Idgham di ayat 5..."></textarea>
+</label>
+</div>
+</div>
+<!-- Sticky Bottom Button -->
+<div class="absolute bottom-0 left-0 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 p-4 pb-6 z-30">
+<button class="flex w-full items-center justify-center rounded-xl h-14 bg-primary text-white text-base font-bold shadow-lg shadow-primary/30 active:shadow-none active:scale-[0.98] hover:bg-green-600 transition-all">
+<span class="material-symbols-outlined mr-2">send</span>
+                Kirim Tugas
+            </button>
+</div>
+</div>
+</body></html>

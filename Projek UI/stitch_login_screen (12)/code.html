@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home Santri Screen</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#11d493",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#10221c",
+                        "card-dark": "#19332b",
+                        "text-secondary": "#92c9b7",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<!-- Main Wrapper -->
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Header Section -->
+<header class="sticky top-0 z-20 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-white/5">
+<div class="flex items-center p-4 justify-between">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 border-2 border-primary" data-alt="Profile picture of Yusuf" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmZtCKfSTrRtOc2vcnkrbkAycjJ0zmCQfdBV4SLlfhbYVRi5SNr0tVzIUmAE-hxHDIazd76nCO1uV50gjUXIA0qzGoKLFrEqgRgN3LGQKeQeSZg5bmNnhi74On2gSwi9plgmVtdMW00r8334U-UaSNwLu1cqdiPLowa6Vm-tVPWJzX7lM7dqvZNMb-fqVK0k8a2wytCYj3-XaNG3WBfmsm3nPP_eYH4qjSpT7emcpBxdL1Ju1MFIiIMly22m7PxassLc07eESuxP4");'>
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-primary rounded-full border-2 border-background-dark"></div>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-medium text-slate-500 dark:text-text-secondary">Ahlan wa sahlan,</span>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight">Yusuf Abdullah</h2>
+</div>
+</div>
+<button class="relative flex items-center justify-center size-10 rounded-full bg-slate-100 dark:bg-white/5 text-slate-900 dark:text-white hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+<span class="absolute top-2 right-2.5 size-2 bg-red-500 rounded-full border border-background-dark"></span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex flex-col px-4 pt-4 gap-6">
+<!-- Halaqoh Info Card -->
+<section>
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 rounded-2xl bg-white dark:bg-card-dark p-5 shadow-sm border border-slate-100 dark:border-white/5 relative overflow-hidden group">
+<!-- Decorative subtle background pattern -->
+<div class="absolute -right-10 -top-10 w-32 h-32 bg-primary/5 rounded-full blur-2xl group-hover:bg-primary/10 transition-all duration-500"></div>
+<div class="flex flex-col gap-1 z-10 flex-1">
+<p class="text-primary text-xs font-semibold uppercase tracking-wider mb-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">mosque</span>
+                            Halaqoh Saat Ini
+                        </p>
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight">Tajwid Dasar - Batch 4</h3>
+<div class="flex items-center gap-2 mt-2">
+<div class="size-6 rounded-full bg-center bg-cover bg-gray-200" data-alt="Small avatar of Ustadz Hanif" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBJBmFv8hxaw3wasviHYfQE-fbREF9kXQaj_qEZHo6-zxDIUzCd4oWWfNMTP8-OAKl-4LY4bDKowubTDUj2S2OU_8s28rmdULLdA9EimIIVk-V_g01ix4dywWlBQQ1ZWO-0oLDXcbQXUjSmwTnS0k4-us6cIBEvU_tJLOiHAfHCIkAbN1zh9hk6CL1rmFYZZWKpNia-xSjhRS4jSh-lLV6c3LxqmfoOcDh-O-XfMOVaMrr4q4vP-yZo7_3XumiXwpGpHcTHpiThS8");'></div>
+<p class="text-slate-500 dark:text-text-secondary text-sm font-medium">Ustadz Hanif</p>
+</div>
+</div>
+<!-- Progress Mini Chart -->
+<div class="flex items-center gap-3 z-10 bg-slate-50 dark:bg-black/20 p-2 rounded-lg pr-4">
+<div class="relative size-10">
+<svg class="size-full -rotate-90" viewbox="0 0 36 36">
+<path class="text-slate-200 dark:text-white/10" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="4"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="75, 100" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center text-[10px] font-bold text-slate-900 dark:text-white">75%</div>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 dark:text-text-secondary uppercase">Kehadiran</span>
+<span class="text-sm font-bold text-slate-900 dark:text-white">Baik</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Active Task Section (Hero) -->
+<section>
+<div class="flex items-center justify-between mb-3">
+<h2 class="text-slate-900 dark:text-white text-[20px] font-bold tracking-tight">Tugas Aktif</h2>
+<a class="text-primary text-sm font-medium hover:underline" href="#">Lihat Semua</a>
+</div>
+<div class="group relative flex flex-col items-stretch justify-start rounded-2xl overflow-hidden shadow-lg bg-white dark:bg-card-dark transition-transform active:scale-[0.99]">
+<!-- Image Banner -->
+<div class="w-full h-32 bg-center bg-no-repeat bg-cover relative" data-alt="Abstract green Islamic geometric pattern background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAld9rCZGrugA32dqk3gT3j4d4QaKFlkInlIRxDRGFcJZXMdDU-Vktez1ePED9wQnsfgMQQgXMoZXV7WfnGvtyATQDY1quP5rvcWl32QHjIW29t69qD95_YL-hFo9uyaJm1d7DZ8hFgJ1GTPpnZX3gy6fCXY2oGhGNTyuLm98elEmZ0rpqNEQg9vyQQcurjWVIn3ZZhhwFxB1pijFmLXNJ0SRX_DpKBW7apcxWuT5DikN-Ysct6wns255H0o0gL5SWsiR_i7VbmrGg");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4 flex justify-between items-end">
+<div class="bg-primary/20 backdrop-blur-sm border border-primary/30 text-primary px-2 py-1 rounded text-xs font-bold uppercase tracking-wide">
+                                 Hafalan &amp; Tajwid
+                             </div>
+</div>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-2 p-5">
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight line-clamp-2">Makharijul Huruf: Surah Al-Fatihah</h3>
+<p class="text-slate-500 dark:text-text-secondary text-sm font-normal leading-normal line-clamp-2">
+                                Rekam bacaan surat Al-Fatihah dengan memperhatikan hukum Mad Lazim.
+                            </p>
+</div>
+<div class="h-px bg-slate-100 dark:bg-white/10 my-2"></div>
+<div class="flex items-center gap-3 justify-between">
+<div class="flex items-center gap-2 text-orange-500 dark:text-orange-400">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+<p class="text-sm font-medium">Besok, 18:00</p>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-primary/90 transition-colors text-background-dark text-sm font-bold leading-normal shadow-[0_0_15px_rgba(17,212,147,0.3)]">
+                                Kerjakan
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Latest Scores Section -->
+<section>
+<div class="flex items-center justify-between mb-3 mt-2">
+<h2 class="text-slate-900 dark:text-white text-[20px] font-bold tracking-tight">Nilai Terbaru</h2>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-white dark:bg-card-dark border border-slate-100 dark:border-white/5 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-bold text-base">Hukum Nun Mati</span>
+<span class="text-slate-500 dark:text-text-secondary text-xs">2 Hari yang lalu</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-xl font-bold text-primary">95</span>
+<span class="text-xs font-bold text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-white/10 px-1.5 py-0.5 rounded">Grade A</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-white dark:bg-card-dark border border-slate-100 dark:border-white/5 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-full bg-blue-500/10 text-blue-500">
+<span class="material-symbols-outlined">graphic_eq</span>
+</div>
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-bold text-base">Idgham Bighunnah</span>
+<span class="text-slate-500 dark:text-text-secondary text-xs">5 Hari yang lalu</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-xl font-bold text-blue-400">88</span>
+<span class="text-xs font-bold text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-white/10 px-1.5 py-0.5 rounded">Grade B+</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-white dark:bg-card-dark border border-slate-100 dark:border-white/5 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-full bg-purple-500/10 text-purple-500">
+<span class="material-symbols-outlined">record_voice_over</span>
+</div>
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-bold text-base">Qalqalah</span>
+<span class="text-slate-500 dark:text-text-secondary text-xs">1 Minggu yang lalu</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-xl font-bold text-primary">92</span>
+<span class="text-xs font-bold text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-white/10 px-1.5 py-0.5 rounded">Grade A-</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-white/90 dark:bg-[#152a23]/95 backdrop-blur-lg border-t border-slate-200 dark:border-white/5 pb-5 pt-3 px-6">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 group w-12" href="#">
+<span class="material-symbols-outlined text-[26px] text-primary group-hover:scale-110 transition-transform">home</span>
+<span class="text-[10px] font-medium text-primary">Beranda</span>
+</a>
+<a class="flex flex-col items-center gap-1 group w-12" href="#">
+<span class="material-symbols-outlined text-[26px] text-slate-400 group-hover:text-slate-600 dark:text-slate-500 dark:group-hover:text-slate-300 transition-colors">assignment</span>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Tugas</span>
+</a>
+<!-- Floating Center Button (Optional) -->
+<a class="flex items-center justify-center size-14 rounded-full bg-primary text-background-dark shadow-lg shadow-primary/40 -mt-6 hover:scale-105 transition-transform" href="#">
+<span class="material-symbols-outlined text-[28px]">mic</span>
+</a>
+<a class="flex flex-col items-center gap-1 group w-12" href="#">
+<span class="material-symbols-outlined text-[26px] text-slate-400 group-hover:text-slate-600 dark:text-slate-500 dark:group-hover:text-slate-300 transition-colors">school</span>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Guru</span>
+</a>
+<a class="flex flex-col items-center gap-1 group w-12" href="#">
+<span class="material-symbols-outlined text-[26px] text-slate-400 group-hover:text-slate-600 dark:text-slate-500 dark:group-hover:text-slate-300 transition-colors">person</span>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Profil</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

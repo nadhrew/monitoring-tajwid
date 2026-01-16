@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detail Feedback Santri</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#11d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102210",
+                        "surface-dark": "#1a2e1a", // Slightly lighter for cards in dark mode
+                        "surface-light": "#ffffff", // White for cards in light mode
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    backgroundImage: {
+                         'islamic-pattern': "radial-gradient(circle at 50% 120%, rgba(17, 212, 17, 0.1) 0%, rgba(16, 34, 16, 0) 50%)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased transition-colors duration-200">
+<div class="relative mx-auto flex h-full min-h-screen w-full max-w-md flex-col overflow-x-hidden bg-background-light dark:bg-background-dark shadow-2xl">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between bg-background-light/90 dark:bg-background-dark/90 px-4 py-4 backdrop-blur-md">
+<button class="group flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 transition-colors hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl text-slate-900 dark:text-white">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold leading-tight">Detail Feedback</h1>
+<div class="h-10 w-10"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 pb-24">
+<!-- Hero / Overall Score Section -->
+<section class="relative mt-2 overflow-hidden rounded-2xl bg-surface-light dark:bg-surface-dark p-6 shadow-sm ring-1 ring-slate-900/5 dark:ring-white/10">
+<!-- Subtle Islamic/Abstract decorative background -->
+<div class="absolute inset-0 bg-islamic-pattern opacity-50"></div>
+<div class="relative z-10 flex flex-col items-center justify-center text-center">
+<span class="mb-1 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">Total Nilai</span>
+<h2 class="text-6xl font-black tracking-tighter text-slate-900 dark:text-white">85</h2>
+<div class="mb-4 mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-xl">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-xl">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-xl">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-xl">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-xl">star_half</span>
+</div>
+<p class="text-2xl font-bold text-primary">Mumtaz!</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Terus pertahankan kualitas bacaanmu.</p>
+</div>
+</section>
+<!-- Task Details -->
+<section class="mt-6 flex flex-col gap-4">
+<div class="rounded-xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm ring-1 ring-slate-900/5 dark:ring-white/5">
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div class="flex-1">
+<p class="text-xs font-medium text-slate-400 dark:text-slate-500">Materi Hafalan</p>
+<h3 class="font-semibold text-slate-900 dark:text-white">Surah Al-Fatihah</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Ayat 1-7 • 12 Oct 2023</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Audio Feedback Player -->
+<section class="mt-6">
+<h3 class="mb-3 px-1 text-base font-bold text-slate-900 dark:text-white">Koreksi Suara Guru</h3>
+<div class="group relative flex items-center gap-3 rounded-2xl bg-slate-900 p-4 shadow-lg dark:bg-[#0a160a] ring-1 ring-white/10">
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-slate-900 transition-transform active:scale-95">
+<span class="material-symbols-outlined filled text-2xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<!-- Fake Waveform Visualization -->
+<div aria-hidden="true" class="flex h-8 flex-1 items-center gap-[3px] overflow-hidden opacity-80">
+<div class="h-3 w-1 rounded-full bg-primary"></div>
+<div class="h-5 w-1 rounded-full bg-primary"></div>
+<div class="h-8 w-1 rounded-full bg-primary"></div>
+<div class="h-4 w-1 rounded-full bg-primary"></div>
+<div class="h-6 w-1 rounded-full bg-primary"></div>
+<div class="h-3 w-1 rounded-full bg-primary/50"></div>
+<div class="h-7 w-1 rounded-full bg-primary/50"></div>
+<div class="h-4 w-1 rounded-full bg-primary/50"></div>
+<div class="h-2 w-1 rounded-full bg-primary/50"></div>
+<div class="h-5 w-1 rounded-full bg-primary/50"></div>
+<div class="h-3 w-1 rounded-full bg-primary/30"></div>
+<div class="h-6 w-1 rounded-full bg-primary/30"></div>
+<div class="h-2 w-1 rounded-full bg-primary/30"></div>
+<div class="h-4 w-1 rounded-full bg-primary/30"></div>
+<div class="h-3 w-1 rounded-full bg-primary/20"></div>
+<div class="h-2 w-1 rounded-full bg-primary/20"></div>
+<div class="h-4 w-1 rounded-full bg-primary/20"></div>
+<div class="h-3 w-1 rounded-full bg-primary/20"></div>
+<div class="h-5 w-1 rounded-full bg-primary/20"></div>
+<div class="h-2 w-1 rounded-full bg-primary/20"></div>
+</div>
+<span class="text-xs font-medium text-slate-300">0:12 / 1:45</span>
+</div>
+</section>
+<!-- Detailed Score Breakdown -->
+<section class="mt-8">
+<h3 class="mb-4 px-1 text-base font-bold text-slate-900 dark:text-white">Rincian Penilaian</h3>
+<div class="space-y-5 rounded-2xl bg-surface-light dark:bg-surface-dark p-5 shadow-sm ring-1 ring-slate-900/5 dark:ring-white/5">
+<!-- Item 1: Makhraj -->
+<div>
+<div class="mb-2 flex justify-between">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Makhraj Huruf</span>
+<span class="text-sm font-bold text-primary">9/10</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
+<div class="h-full w-[90%] rounded-full bg-primary shadow-[0_0_10px_rgba(17,212,17,0.4)]"></div>
+</div>
+</div>
+<!-- Item 2: Sifat -->
+<div>
+<div class="mb-2 flex justify-between">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Sifat Huruf</span>
+<span class="text-sm font-bold text-primary">8.5/10</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
+<div class="h-full w-[85%] rounded-full bg-primary shadow-[0_0_10px_rgba(17,212,17,0.4)]"></div>
+</div>
+</div>
+<!-- Item 3: Hukum Mad -->
+<div>
+<div class="mb-2 flex justify-between">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Hukum Mad</span>
+<span class="text-sm font-bold text-yellow-400">7/10</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
+<div class="h-full w-[70%] rounded-full bg-yellow-400"></div>
+</div>
+</div>
+<!-- Item 4: Ghunnah -->
+<div>
+<div class="mb-2 flex justify-between">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Ghunnah &amp; Ikhfa</span>
+<span class="text-sm font-bold text-primary">9.5/10</span>
+</div>
+<div class="h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
+<div class="h-full w-[95%] rounded-full bg-primary shadow-[0_0_10px_rgba(17,212,17,0.4)]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Guru Notes -->
+<section class="mt-6">
+<h3 class="mb-3 px-1 text-base font-bold text-slate-900 dark:text-white">Catatan Guru</h3>
+<div class="rounded-xl border border-slate-200 bg-slate-50 p-5 dark:border-white/10 dark:bg-white/5">
+<div class="flex gap-3">
+<img class="h-10 w-10 rounded-full object-cover ring-2 ring-white dark:ring-slate-800" data-alt="Avatar of Ustadz Ahmad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO9aepQwwt9lB1AX1hsdmAcNhhhXt8ngwwEHxhqvRtQbckncXuAhX3N8xwV4kyX6rr9hDu589oCdfXZkYSGpX-N0eveD5I1ouBNMcseNs33ydWewCvD2WOcNstiIuwDOi8H8knN9I7PZcz1mxc1gKlpgu7VNpbDlNHe3_RnX1sPv8H8RjfJUchcUHu5nC4covKIy9GnVl0h9R7GnGpjZVjrpZbAeIZdl4INhQV0KoNzILYXV1ihcEYpNTRITkFi27Kj2qQR8zE86I"/>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Ustadz Ahmad</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Guru Tahsin</p>
+</div>
+</div>
+<div class="mt-3 h-px w-full bg-slate-200 dark:bg-white/10"></div>
+<p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                        "MasyaAllah Tabarakallah, bacaan antum sudah sangat baik secara keseluruhan. Makhraj 'Ain dan Ha sudah tepat. Namun tolong perhatikan lagi panjang pendek (Mad) pada ayat ke-3 dan 5, jangan terlalu terburu-buru."
+                    </p>
+</div>
+</section>
+</main>
+<!-- Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-40 mx-auto max-w-md border-t border-slate-200 bg-background-light/95 p-4 backdrop-blur dark:border-white/10 dark:bg-background-dark/95">
+<button class="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-4 text-base font-bold text-slate-900 shadow-lg shadow-primary/20 transition-all hover:bg-primary/90 active:scale-[0.98]">
+<span class="material-symbols-outlined">refresh</span>
+                Ulangi Setoran
+            </button>
+</div>
+</div>
+</body></html>

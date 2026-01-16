@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TajwidMonitor Splash Screen</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1c5f21",
+              "background-light": "#f6f8f6",
+              "background-dark": "#131f14",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+            animation: {
+                'indeterminate': 'indeterminate 1.5s infinite linear',
+            },
+            keyframes: {
+                indeterminate: {
+                    '0%': { transform: 'translateX(-100%)' },
+                    '100%': { transform: 'translateX(100%)' },
+                }
+            }
+          },
+        },
+      }
+    </script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        /* Subtle geometric pattern background */
+        .bg-pattern {
+            background-image: radial-gradient(#1c5f21 0.75px, transparent 0.75px), radial-gradient(#1c5f21 0.75px, #f6f8f6 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+        .dark .bg-pattern {
+             background-image: radial-gradient(#4ade80 0.75px, transparent 0.75px), radial-gradient(#4ade80 0.75px, #131f14 0.75px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#101911] dark:text-white transition-colors duration-200">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Background Pattern Layer -->
+<div class="absolute inset-0 z-0 opacity-[0.03] dark:opacity-[0.05] bg-pattern pointer-events-none"></div>
+<!-- Main Content Wrapper -->
+<div class="relative z-10 flex flex-1 flex-col items-center justify-center p-6 pb-20">
+<!-- Logo Section -->
+<div class="mb-8 flex flex-col items-center gap-3">
+<div class="relative flex items-center justify-center">
+<!-- Decorative outer ring -->
+<div class="absolute inset-[-8px] rounded-full border border-primary/10 dark:border-primary/30"></div>
+<!-- Logo Container -->
+<div class="w-32 h-32 rounded-full overflow-hidden shadow-xl shadow-primary/10 dark:shadow-black/40 ring-4 ring-white dark:ring-[#1a2c1c]">
+<div class="w-full h-full bg-cover bg-center" data-alt="Abstract green Islamic geometric logo symbol" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4ujkwxHWr-03gIFk_YmzdIsjxjtfCKgVSkY8sIOBH-sUzJ68nvqT3rHMIY23lryhDc7m5iQIPMRyzJG8__Rgaxovc1cUFjENvNiu9rpO6jCRtZa82m93kjkatD5iwt-3ujP9lfAyC3rdyRFun3-DI-GbWc66cJfzrTxb4NC-bmYkVQNRVIeIT0iq2Wzn_8NTvuIkHbi8ZB6qImYYp7W0Q618NRhjgXIM5cS0i5aSTPOzU2yYmFIdLXjKlBRV7Cuks7Hql0HXmcqo");'>
+</div>
+</div>
+</div>
+</div>
+<!-- Typography Section -->
+<div class="flex flex-col items-center text-center max-w-xs">
+<!-- HeadlineText -->
+<h1 class="text-primary dark:text-green-400 tracking-tight text-[32px] font-bold leading-tight px-4 pb-2">
+                    TajwidMonitor
+                </h1>
+<!-- BodyText -->
+<p class="text-[#101911]/70 dark:text-white/70 text-base font-medium leading-normal px-4">
+                    Guru &amp; Santri Learning Portal
+                </p>
+</div>
+</div>
+<!-- Footer / Loading Section -->
+<div class="relative z-10 w-full px-10 pb-12 pt-4">
+<div class="flex flex-col gap-3">
+<!-- Loading Label -->
+<div class="flex gap-6 justify-center">
+<p class="text-primary/80 dark:text-green-400/80 text-xs font-semibold tracking-widest uppercase flex items-center gap-2">
+<span class="material-symbols-outlined text-sm animate-spin">sync</span>
+                        Checking Authorization
+                    </p>
+</div>
+<!-- ProgressBar -->
+<div class="rounded-full bg-primary/10 dark:bg-white/10 h-1.5 w-full overflow-hidden relative">
+<!-- Using an indeterminate animation for loading state -->
+<div class="absolute top-0 left-0 h-full w-1/3 bg-primary dark:bg-green-500 rounded-full animate-indeterminate"></div>
+</div>
+</div>
+<!-- Safe Area Bottom Spacer for iOS -->
+<div class="h-6 w-full"></div>
+</div>
+</div>
+</body></html>

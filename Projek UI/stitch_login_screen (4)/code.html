@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home Guru Screen</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c5f21",
+                        "primary-dark": "#144618",
+                        "primary-light": "#2e8535",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#131f14",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e2e20",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "1.5rem",
+                        "xl": "2rem",
+                        "2xl": "2.5rem", 
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(28, 95, 33, 0.08)',
+                        'glow': '0 0 15px rgba(28, 95, 33, 0.3)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for clean UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Islamic geometric pattern simulation with CSS */
+        .islamic-pattern {
+            background-color: #1c5f21;
+            background-image: 
+                radial-gradient(circle at 100% 100%, rgba(255,255,255,0.08) 15%, transparent 15%), 
+                radial-gradient(circle at 0% 100%, rgba(255,255,255,0.08) 15%, transparent 15%), 
+                radial-gradient(circle at 100% 0%, rgba(255,255,255,0.08) 15%, transparent 15%), 
+                radial-gradient(circle at 0% 0%, rgba(255,255,255,0.08) 15%, transparent 15%);
+            background-size: 40px 40px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 min-h-screen pb-24 selection:bg-primary selection:text-white">
+<!-- Header Section -->
+<header class="relative islamic-pattern pt-14 pb-12 px-6 rounded-b-2xl shadow-lg z-10">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="w-12 h-12 rounded-full border-2 border-white/20 overflow-hidden bg-white/10" data-alt="Portrait of Ustadz Abdullah smiling gently">
+<img alt="Profile" class="w-full h-full object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdILqXAyOHVhvoXR4k5_GRK3dqPS2du8vBsn5C3gAOJczw0p0bOkEVPJ4WPnHeNe2h_jNrf11jYv9ezMSi2YiV5xHID-ybahfx8OdirujEbandz9gi0rhhQH-x8VgWUM77OU-gsCgpSmuVNglYkvu2outOM15qjy-tJax3RREcJDknPgcgLpc22F0OYVq0mpuo5m9sKVxTNXDmCeUYNSYEAn09l7g3db_3qyJ4M8cOl8hs9G76btyggifXjQcgmVsqI1XNzAxrn98"/>
+</div>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-400 border-2 border-primary rounded-full"></div>
+</div>
+<div>
+<p class="text-green-100 text-sm font-medium opacity-90">Assalamualaikum,</p>
+<h1 class="text-white text-xl font-bold tracking-tight">Ustadz Abdullah</h1>
+</div>
+</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm text-white hover:bg-white/20 transition-colors border border-white/10 relative">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+<span class="absolute top-2.5 right-3 w-2 h-2 bg-red-500 rounded-full border border-primary"></span>
+</button>
+</div>
+</header>
+<!-- Stats Dashboard -->
+<section class="px-6 -mt-8 relative z-20">
+<div class="flex gap-4">
+<!-- Active Halaqoh Card -->
+<div class="flex-1 bg-surface-light dark:bg-surface-dark p-5 rounded-xl shadow-soft border border-gray-100 dark:border-gray-800 flex flex-col justify-between group hover:border-primary/30 transition-all">
+<div class="flex justify-between items-start mb-2">
+<div class="p-2.5 bg-green-50 dark:bg-primary/20 rounded-full text-primary dark:text-green-400 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[22px]">mosque</span>
+</div>
+</div>
+<div>
+<p class="text-3xl font-bold text-gray-900 dark:text-white mb-0.5">5</p>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Active Halaqoh</p>
+</div>
+</div>
+<!-- Total Santri Card -->
+<div class="flex-1 bg-surface-light dark:bg-surface-dark p-5 rounded-xl shadow-soft border border-gray-100 dark:border-gray-800 flex flex-col justify-between group hover:border-primary/30 transition-all">
+<div class="flex justify-between items-start mb-2">
+<div class="p-2.5 bg-green-50 dark:bg-primary/20 rounded-full text-primary dark:text-green-400 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[22px]">groups</span>
+</div>
+</div>
+<div>
+<p class="text-3xl font-bold text-gray-900 dark:text-white mb-0.5">32</p>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Total Santri</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Needs Review / Latest Submissions -->
+<section class="px-6 mt-8">
+<div class="flex justify-between items-center mb-5">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white tracking-tight">Setoran Terbaru</h2>
+<a class="text-sm font-semibold text-primary dark:text-green-400 hover:opacity-80 flex items-center gap-0.5" href="#">
+                See all
+                <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Item 1 -->
+<article class="bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 flex items-center justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center gap-4 flex-1">
+<div class="w-14 h-14 rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden flex-shrink-0" data-alt="Student Ahmad Fulan portrait">
+<img alt="Student" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiRSFXFdOpOjdgWmhSmvTgetSPF5Ih9UYkElFznZrTJ_f-6Ipss8ljrJ-MNKojvpjlt4B0BjXysJGns0N8IHlpFEXj8OuAm8YTVHxVqemrk4rtV9458XmNfaZh2R7ScAtugzBj98-Nxpbk7RMsPAT14_9KM4hX8_gPTfoFb1lKAK38IPCsCmuWKVmd9Olz48uRbuKzOg9iTiLYI0VIpf1i9ZFW_GRwm8MSYmtiVZ2fJb_MWbN4hl3yguAUO0WBdo2BRIZvZjurnWM"/>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<h3 class="text-base font-bold text-gray-900 dark:text-white truncate">Ahmad Fulan</h3>
+<p class="text-sm font-medium text-primary dark:text-green-400 truncate mb-1">Surah Al-Mulk: 1-5</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-gray-400">schedule</span>
+<p class="text-xs text-gray-500 dark:text-gray-400">2 mins ago</p>
+</div>
+</div>
+</div>
+<button aria-label="Grade submission" class="w-10 h-10 flex-shrink-0 flex items-center justify-center bg-primary hover:bg-primary-dark text-white rounded-full shadow-lg shadow-primary/30 transition-all transform active:scale-95 ml-2">
+<span class="material-symbols-outlined filled text-[24px]">play_arrow</span>
+</button>
+</article>
+<!-- Item 2 -->
+<article class="bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 flex items-center justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center gap-4 flex-1">
+<div class="w-14 h-14 rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden flex-shrink-0" data-alt="Student Siti Aminah portrait">
+<img alt="Student" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyoyKtGGRAHbrojOZs9ZMAlVrwogETa3QncNinMrA9Kdt0fezm8SE0Dxx9IZMwAK1Njwz8G3FSHjyY3ZXSCw9PmXjkXMxtrvIvD0uL-CUZuEHF4J-l8pxkbXlQ7VsJcleyYZ5SyNhHUELg06k_vZ4UmAIXHJigFVc-3JtfrO99Eo_mJCSdwBpx4T9SdS1dcv2-Y-ZwcjwPPBy1rbuLHpdk0eZof5Qxz5ouiab-EKDQWJTlie9SUCJD8y4P6hz6sEt5WbfQIfxOjcU"/>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<h3 class="text-base font-bold text-gray-900 dark:text-white truncate">Siti Aminah</h3>
+<p class="text-sm font-medium text-primary dark:text-green-400 truncate mb-1">Surah Yasin: 10-20</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-gray-400">schedule</span>
+<p class="text-xs text-gray-500 dark:text-gray-400">1 hour ago</p>
+</div>
+</div>
+</div>
+<button aria-label="Grade submission" class="w-10 h-10 flex-shrink-0 flex items-center justify-center bg-primary hover:bg-primary-dark text-white rounded-full shadow-lg shadow-primary/30 transition-all transform active:scale-95 ml-2">
+<span class="material-symbols-outlined filled text-[24px]">play_arrow</span>
+</button>
+</article>
+<!-- Item 3 -->
+<article class="bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 flex items-center justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center gap-4 flex-1">
+<div class="w-14 h-14 rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden flex-shrink-0" data-alt="Student Budi Santoso portrait">
+<img alt="Student" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASI9-e4VBC69SbvtGvB2ucjKDVWsVepK1kVX_8a1oppOPGn2XU_HMpJmsLLhAtwuBvlYqlSus-yahxPSUbSPTgsyf1lSBPBnGWCX1WtsPgT-BTzLLLcGy2yRduzq_S4c3At9rHn7kxHqdpJEN_4x5ui9lcx1wjraoY1UobZZ8-Jh8rwe7nLDj8iTqCr1r2GzgC3IKlL1NQiB8LGatZAYiygWnyQOlOlFk8AOsYZbzGw6m0CLo1qN5B0MSvcb9qfGXEG4kEKsJW0gw"/>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<h3 class="text-base font-bold text-gray-900 dark:text-white truncate">Budi Santoso</h3>
+<p class="text-sm font-medium text-primary dark:text-green-400 truncate mb-1">Iqra 5: Page 2</p>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-gray-400">schedule</span>
+<p class="text-xs text-gray-500 dark:text-gray-400">3 hours ago</p>
+</div>
+</div>
+</div>
+<button aria-label="Grade submission" class="w-10 h-10 flex-shrink-0 flex items-center justify-center bg-primary hover:bg-primary-dark text-white rounded-full shadow-lg shadow-primary/30 transition-all transform active:scale-95 ml-2">
+<span class="material-symbols-outlined filled text-[24px]">play_arrow</span>
+</button>
+</article>
+</div>
+</section>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full bg-surface-light/90 dark:bg-[#131f14]/90 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 z-50 pb-safe">
+<div class="flex justify-around items-center h-20 px-2">
+<!-- Home (Active) -->
+<button class="flex flex-col items-center justify-center gap-1 w-16 group">
+<div class="w-10 h-8 rounded-full bg-primary/10 flex items-center justify-center transition-all">
+<span class="material-symbols-outlined text-primary text-[26px] filled font-variation-settings-'FILL'-1">home</span>
+</div>
+<span class="text-[10px] font-bold text-primary">Home</span>
+</button>
+<!-- Halaqoh -->
+<button class="flex flex-col items-center justify-center gap-1 w-16 group opacity-60 hover:opacity-100 transition-opacity">
+<div class="w-10 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400 text-[26px]">school</span>
+</div>
+<span class="text-[10px] font-medium text-gray-500 dark:text-gray-400">Halaqoh</span>
+</button>
+<!-- Chat -->
+<button class="flex flex-col items-center justify-center gap-1 w-16 group opacity-60 hover:opacity-100 transition-opacity">
+<div class="w-10 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400 text-[26px]">chat_bubble</span>
+</div>
+<span class="text-[10px] font-medium text-gray-500 dark:text-gray-400">Chat</span>
+</button>
+<!-- Profile -->
+<button class="flex flex-col items-center justify-center gap-1 w-16 group opacity-60 hover:opacity-100 transition-opacity">
+<div class="w-10 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400 text-[26px]">person</span>
+</div>
+<span class="text-[10px] font-medium text-gray-500 dark:text-gray-400">Profile</span>
+</button>
+</div>
+</nav>
+<!-- Safe area spacing for bottom nav -->
+<div class="h-6"></div>
+</body></html>

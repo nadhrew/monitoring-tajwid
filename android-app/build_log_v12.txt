@@ -1,0 +1,95 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:mergeDebugStartupProfile UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/auth/PendingApprovalScreen.kt:112:39 '@property:Deprecated(...) val Icons.Outlined.HelpOutline: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.HelpOutline.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/auth/PendingApprovalScreen.kt:120:50 '@property:Deprecated(...) val Icons.Outlined.HelpOutline: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.HelpOutline.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/auth/RegisterScreen.kt:53:57 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/auth/UploadCertificationScreen.kt:55:57 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/CreateTaskScreen.kt:58:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/CreateTaskScreen.kt:152:49 '@property:Deprecated(...) val Icons.Outlined.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.MenuBook.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/CreateTaskScreen.kt:270:43 '@property:Deprecated(...) val Icons.Outlined.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Send.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/GradingScreen.kt:67:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/HalaqohDetailScreen.kt:44:56 '@property:Deprecated(...) val Icons.Outlined.Assignment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Assignment.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/HalaqohDetailScreen.kt:68:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/HalaqohListScreen.kt:59:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/HalaqohListScreen.kt:200:58 '@property:Deprecated(...) val Icons.Outlined.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.MenuBook.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/HomeGuruScreen.kt:344:50 '@property:Deprecated(...) val Icons.Outlined.Assignment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Assignment.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/ProfileGuruScreen.kt:50:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/ProfileGuruScreen.kt:194:43 '@property:Deprecated(...) val Icons.Outlined.Logout: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Logout.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/guru/SubmissionsListScreen.kt:63:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/DoTaskScreen.kt:61:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/DoTaskScreen.kt:335:43 '@property:Deprecated(...) val Icons.Outlined.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Send.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/FeedbackDetailScreen.kt:72:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/HalaqohDetailSantriScreen.kt:88:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/HalaqohDetailSantriScreen.kt:94:44 '@property:Deprecated(...) val Icons.Outlined.Logout: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Logout.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/HalaqohDetailSantriScreen.kt:205:43 '@property:Deprecated(...) val Icons.Outlined.Logout: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Logout.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/HomeSantriScreen.kt:239:50 '@property:Deprecated(...) val Icons.Outlined.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.MenuBook.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/HomeSantriScreen.kt:472:42 '@property:Deprecated(...) val Icons.Outlined.Assignment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Assignment.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/JoinHalaqohScreen.kt:52:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/JoinHalaqohScreen.kt:208:39 '@property:Deprecated(...) val Icons.Outlined.Login: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Login.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/ProfileSantriScreen.kt:52:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/ProfileSantriScreen.kt:142:58 '@property:Deprecated(...) val Icons.Outlined.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.MenuBook.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/ProfileSantriScreen.kt:272:43 '@property:Deprecated(...) val Icons.Outlined.Logout: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Logout.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/TaskListScreen.kt:64:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/santri/TaskListScreen.kt:115:58 '@property:Deprecated(...) val Icons.Outlined.Assignment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Assignment.
+w: file:///home/nadhrew/monitoring-tajwid/android-app/app/src/main/java/com/tajwidmonitor/ui/shared/TajwidMaterialsScreen.kt:66:44 '@property:Deprecated(...) val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:hiltAggregateDepsDebug
+
+> Task :app:hiltJavaCompileDebug
+warning: Kapt support in Moshi Kotlin Code Gen is deprecated and will be removed in 2.0. Please migrate to KSP. https://github.com/square/moshi#codegen
+Note: /home/nadhrew/monitoring-tajwid/android-app/app/build/generated/hilt/component_sources/debug/com/tajwidmonitor/Hilt_TajwidMonitorApp.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
+
+> Task :app:processDebugJavaRes
+> Task :app:transformDebugClassesWithAsm
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:assembleDebug
+> Task :app:createDebugApkListingFileRedirect
+
+[Incubating] Problems report is available at: file:///home/nadhrew/monitoring-tajwid/android-app/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 22s
+42 actionable tasks: 13 executed, 29 up-to-date
+Configuration cache entry reused.

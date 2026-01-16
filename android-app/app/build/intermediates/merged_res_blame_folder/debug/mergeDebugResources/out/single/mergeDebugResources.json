@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.tajwidmonitor.app-debug-74:/drawable_logo.png.flat",
+        "source": "com.tajwidmonitor.app-main-76:/drawable/logo.png"
+    },
+    {
+        "merged": "com.tajwidmonitor.app-debug-74:/xml_data_extraction_rules.xml.flat",
+        "source": "com.tajwidmonitor.app-main-76:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.tajwidmonitor.app-debug-74:/drawable_ic_launcher_foreground.png.flat",
+        "source": "com.tajwidmonitor.app-main-76:/drawable/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.tajwidmonitor.app-debug-74:/xml_backup_rules.xml.flat",
+        "source": "com.tajwidmonitor.app-main-76:/xml/backup_rules.xml"
+    }
+]

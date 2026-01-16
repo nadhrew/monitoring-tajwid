@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kerjakan Tugas Santri</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf82",
+                        "primary-dark": "#12a868",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#11211a",
+                        "surface-dark": "#1c3026",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"],
+                        "arabic": ["Amiri", "serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            line-height: 2.2;
+            direction: rtl;
+        }
+        /* Hide scrollbar for clean UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased transition-colors duration-200">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- Background Pattern/Decoration -->
+<div class="absolute top-0 left-0 w-full h-64 bg-gradient-to-b from-primary/10 to-transparent pointer-events-none z-0"></div>
+<!-- TopAppBar -->
+<div class="relative z-10 flex items-center p-4 pt-6 pb-2 justify-between shrink-0">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Kerjakan Tugas</h2>
+</div>
+<!-- Main Scrollable Content -->
+<div class="relative z-10 flex-1 overflow-y-auto no-scrollbar pb-40">
+<!-- Task Info Card (DescriptionList modified) -->
+<div class="px-4 py-2">
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl p-5 shadow-sm border border-gray-200 dark:border-white/5">
+<div class="flex justify-between items-center py-2 border-b border-gray-100 dark:border-white/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">menu_book</span>
+<p class="text-slate-500 dark:text-[#93c8b2] text-sm font-medium">Surah</p>
+</div>
+<p class="text-slate-900 dark:text-white text-sm font-semibold text-right">Al-Fatihah</p>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-gray-100 dark:border-white/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">format_list_numbered</span>
+<p class="text-slate-500 dark:text-[#93c8b2] text-sm font-medium">Ayat</p>
+</div>
+<p class="text-slate-900 dark:text-white text-sm font-semibold text-right">1 - 7</p>
+</div>
+<div class="flex justify-between items-center py-2 pt-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">event</span>
+<p class="text-slate-500 dark:text-[#93c8b2] text-sm font-medium">Batas Waktu</p>
+</div>
+<p class="text-red-500 dark:text-red-400 text-sm font-semibold text-right">Hari ini • 20:00</p>
+</div>
+</div>
+</div>
+<!-- Spacer -->
+<div class="h-4"></div>
+<!-- Quran Reading Section -->
+<div class="px-4">
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl p-6 shadow-sm border border-gray-200 dark:border-white/5 min-h-[400px]">
+<!-- Bismillah Headline -->
+<div class="text-center pb-6 border-b border-gray-100 dark:border-white/5 mb-6">
+<h1 class="arabic-text text-slate-900 dark:text-white text-3xl font-bold leading-relaxed">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h1>
+</div>
+<!-- Verses BodyText -->
+<div class="space-y-6 text-center">
+<p class="arabic-text text-slate-800 dark:text-gray-100 text-2xl font-normal leading-loose">
+                            ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ ۝١<br/>
+                            ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ۝٢<br/>
+                            مَٰلِكِ يَوْمِ ٱلدِّينِ ۝٣<br/>
+                            إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝٤<br/>
+                            ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ ۝٥<br/>
+                            صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ<br/>
+                            غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ ۝٦
+                        </p>
+</div>
+</div>
+<div class="h-6"></div>
+<div class="text-center">
+<p class="text-xs text-slate-400 dark:text-slate-500">Akhir dari ayat yang ditugaskan</p>
+</div>
+</div>
+</div>
+<!-- Recording Interface (Fixed Bottom) -->
+<div class="absolute bottom-0 left-0 w-full z-20 bg-surface-light/95 dark:bg-[#11211a]/95 backdrop-blur-lg border-t border-gray-200 dark:border-white/10 rounded-t-3xl shadow-[0_-4px_20px_rgba(0,0,0,0.1)]">
+<div class="flex flex-col items-center p-6 pb-8">
+<!-- Timer & Waveform Area -->
+<div class="flex flex-col items-center w-full mb-6">
+<div class="text-3xl font-mono font-medium text-slate-900 dark:text-white mb-2 tracking-wider">00:14</div>
+<!-- Waveform Visualizer -->
+<div class="flex items-center justify-center gap-[3px] h-12 w-full max-w-[200px] mb-2 opacity-80">
+<!-- Generating some random bars for the visualizer -->
+<div class="w-1 bg-primary rounded-full h-3 animate-pulse"></div>
+<div class="w-1 bg-primary rounded-full h-5"></div>
+<div class="w-1 bg-primary rounded-full h-8 animate-pulse"></div>
+<div class="w-1 bg-primary rounded-full h-4"></div>
+<div class="w-1 bg-primary rounded-full h-6 animate-pulse"></div>
+<div class="w-1 bg-primary rounded-full h-10"></div>
+<div class="w-1 bg-primary rounded-full h-7"></div>
+<div class="w-1 bg-primary rounded-full h-4 animate-pulse"></div>
+<div class="w-1 bg-primary rounded-full h-8"></div>
+<div class="w-1 bg-primary rounded-full h-12 animate-pulse"></div> <!-- Peak -->
+<div class="w-1 bg-primary rounded-full h-6"></div>
+<div class="w-1 bg-primary rounded-full h-4 animate-pulse"></div>
+<div class="w-1 bg-primary rounded-full h-9"></div>
+<div class="w-1 bg-primary rounded-full h-5"></div>
+<div class="w-1 bg-primary rounded-full h-3 animate-pulse"></div>
+<div class="w-1 bg-primary rounded-full h-2"></div>
+</div>
+<p class="text-xs font-medium text-primary uppercase tracking-widest">Merekam...</p>
+</div>
+<!-- Controls Row -->
+<div class="flex items-center justify-between w-full max-w-xs gap-6">
+<!-- Delete Button (Secondary) -->
+<button class="flex flex-col items-center justify-center gap-1 group">
+<div class="size-12 rounded-full bg-red-100 dark:bg-red-500/10 flex items-center justify-center text-red-500 dark:text-red-400 transition group-hover:bg-red-200 dark:group-hover:bg-red-500/20">
+<span class="material-symbols-outlined text-[24px]">delete</span>
+</div>
+<span class="text-[10px] font-medium text-slate-500 dark:text-slate-400">Hapus</span>
+</button>
+<!-- Main Action Button (Stop/Record) -->
+<div class="relative">
+<!-- Pulsing effect ring -->
+<div class="absolute inset-0 rounded-full bg-primary/30 animate-ping"></div>
+<button class="relative size-20 rounded-full bg-primary flex items-center justify-center text-white shadow-lg shadow-primary/40 hover:bg-primary-dark transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[40px]">stop_circle</span>
+</button>
+</div>
+<!-- Play Button (Secondary - Disabled state example or active) -->
+<button class="flex flex-col items-center justify-center gap-1 group opacity-50 cursor-not-allowed">
+<div class="size-12 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-400 dark:text-white/40">
+<span class="material-symbols-outlined text-[24px] fill-current">play_arrow</span>
+</div>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Putar</span>
+</button>
+</div>
+<!-- Submit Button (Initially Hidden or Disabled, shown here for visual layout) -->
+<div class="w-full mt-8">
+<button class="w-full h-12 bg-primary hover:bg-primary-dark text-white font-semibold rounded-xl shadow-lg shadow-primary/20 transition flex items-center justify-center gap-2">
+<span>KIRIM JAWABAN</span>
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

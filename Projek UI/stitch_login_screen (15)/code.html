@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tugas Saya Santri Screen</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "primary-dark": "#0ea641",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "surface-dark": "#193322",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white antialiased selection:bg-primary selection:text-black">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Header Section -->
+<header class="sticky top-0 z-20 bg-background-dark/95 backdrop-blur-md border-b border-[#326744]/30 px-4 pt-4 pb-2">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="relative group cursor-pointer">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 ring-2 ring-primary/30" data-alt="Portrait of a young male student wearing a peci" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFbQdHjG_ozxsa3GQ9CoPfoJD0eujFnoDcFXbpAQ7xocXD73R4zJ9lVjd_yxG6knojoHLghXAuNLkXnBbVlSeIJ1t8Pm37xCxP3JjTY60MRLG0k5DlE1nlx-Uj_nlFUaQ4kSR6UD18tEa5qzhymXGivGXbvTVqOPP-uY8dcl9oGmhSsZ7F8ybn1_dsDaezKE2w-AiC5XuLik8cVqSEjBBlgw57RYuojxeP6XjneN0YarJm_aa1i-lH8Wvt7uTdL5fimu0jp5ToQdg");'>
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-primary rounded-full border-2 border-background-dark"></div>
+</div>
+<div>
+<p class="text-[#92c9a4] text-xs font-normal">Assalamu'alaikum,</p>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Ahmad Santri</h2>
+</div>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-surface-dark transition-colors relative">
+<span class="material-symbols-outlined text-white">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full"></span>
+</button>
+</div>
+<!-- Tabs -->
+<div class="flex w-full">
+<button class="flex flex-col items-center justify-center border-b-[3px] border-primary text-white pb-3 pt-2 flex-1 transition-colors">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Aktif</p>
+</button>
+<button class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-[#92c9a4] hover:text-white pb-3 pt-2 flex-1 transition-colors">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Selesai</p>
+</button>
+<button class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-[#92c9a4] hover:text-white pb-3 pt-2 flex-1 transition-colors">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Semua</p>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col gap-5 p-4">
+<!-- Context Title -->
+<div class="flex justify-between items-end">
+<h3 class="text-white text-base font-bold">Tugas Minggu Ini</h3>
+<span class="text-xs text-primary font-medium cursor-pointer">Lihat Kalender</span>
+</div>
+<!-- Card 1: Active -->
+<div class="group relative flex flex-col sm:flex-row items-stretch gap-4 rounded-xl bg-surface-dark p-4 shadow-lg border border-[#326744]/20 hover:border-primary/50 transition-all">
+<!-- Background Pattern (Subtle) -->
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/arabesque.png')] opacity-[0.03] pointer-events-none rounded-xl"></div>
+<div class="flex flex-col flex-1 justify-between gap-4 z-10">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-[#23482f] text-primary uppercase tracking-wide">Makhraj</span>
+<span class="text-[#92c9a4] text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                Deadline: 12 Okt
+                            </span>
+</div>
+<p class="text-white text-lg font-bold leading-tight">Surah Al-Baqarah: 1-5</p>
+<p class="text-[#92c9a4] text-sm font-normal line-clamp-2">Perhatikan panjang pendek mad dan kejelasan huruf 'Ain.</p>
+</div>
+<button class="flex w-full sm:w-fit items-center justify-center gap-2 rounded-lg h-10 px-6 bg-primary text-black hover:bg-primary/90 transition-colors text-sm font-bold shadow-[0_0_10px_rgba(19,236,91,0.2)]">
+<span class="material-symbols-outlined text-[18px]">mic</span>
+<span>Kerjakan</span>
+</button>
+</div>
+<div class="w-full sm:w-32 h-32 sm:h-auto bg-center bg-no-repeat bg-cover rounded-lg shrink-0 shadow-inner" data-alt="Abstract green geometric islamic pattern background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBeB3habzucLn4ZGmusI9TgV14-sgb9zNZw2FUkQ9U8eGLl68CfmSk8Q3C4hzSWmhtTopa3v5JpTsMEmtzLqioH_6kdG2m-hT0P6PRRhgbjPDk0e4ON3wLHg-MUAGAhRsaIEIEWB4eYOup4uhELiq1owMaedfn9svNVOG3gHbr_wlETeryJndyOQ08xcArU7dpJU0uhUK3dh5Bb37fVtX2NsF-5WOiRyZwr_NNljtEh6KW_sqs_IIZRvuQ_o0lqY96B7TssDo9tNCI");'>
+</div>
+</div>
+<!-- Card 2: Active (Urgent) -->
+<div class="group relative flex flex-col sm:flex-row items-stretch gap-4 rounded-xl bg-surface-dark p-4 shadow-lg border border-[#326744]/20 hover:border-primary/50 transition-all">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/arabesque.png')] opacity-[0.03] pointer-events-none rounded-xl"></div>
+<div class="flex flex-col flex-1 justify-between gap-4 z-10">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-[#23482f] text-[#a4eec0] uppercase tracking-wide">Teori</span>
+<span class="text-red-400 text-xs flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[14px] fill-1">warning</span>
+                                Sisa 3 Hari
+                            </span>
+</div>
+<p class="text-white text-lg font-bold leading-tight">Hukum Nun Mati &amp; Tanwin</p>
+<p class="text-[#92c9a4] text-sm font-normal">Kuis pilihan ganda 20 soal tentang Izhar dan Idgham.</p>
+</div>
+<button class="flex w-full sm:w-fit items-center justify-center gap-2 rounded-lg h-10 px-6 bg-primary text-black hover:bg-primary/90 transition-colors text-sm font-bold shadow-[0_0_10px_rgba(19,236,91,0.2)]">
+<span class="material-symbols-outlined text-[18px]">quiz</span>
+<span>Mulai Kuis</span>
+</button>
+</div>
+<div class="w-full sm:w-32 h-32 sm:h-auto bg-center bg-no-repeat bg-cover rounded-lg shrink-0 shadow-inner grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all" data-alt="Close up of an open Quran book with warm lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCLeYLleiCKGI_fIY0DASleKoZ7wBkNGUIUvyCFhypm9QFiPZDFVtLk6eYD5JdCcF1pqcryV5H_NB4nZp78-0JYpZBiCw5TSh7kxRIpnSUuaUhh_Qqhq-PPZ-TK-iGBZfKKvraLgDg0AImmM06YpDfUN7qxv95wDmoUF7q1VTsr8XovrGJDrCO8nBW1nu6mBB2K_lVrwMFtF6NbBO1nu2OOUEPxOzuP82CwztXYA7A34T9ac4-6818zdHG-d66Pj-odeB_fJuTmnIY");'>
+</div>
+</div>
+<!-- Section Divider -->
+<div class="h-px bg-gradient-to-r from-transparent via-[#326744] to-transparent my-2"></div>
+<div class="flex justify-between items-end">
+<h3 class="text-white text-base font-bold opacity-80">Baru Saja Selesai</h3>
+</div>
+<!-- Card 3: Completed -->
+<div class="group relative flex flex-col sm:flex-row items-stretch gap-4 rounded-xl bg-surface-dark/60 p-4 shadow-sm border border-transparent hover:bg-surface-dark hover:border-[#326744]/30 transition-all">
+<div class="flex flex-col flex-1 justify-between gap-4 z-10">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-[#23482f]/50 text-gray-400 uppercase tracking-wide">Hafalan</span>
+<span class="text-primary text-xs flex items-center gap-1 font-bold">
+<span class="material-symbols-outlined text-[14px] fill-1">check_circle</span>
+                                Selesai
+                            </span>
+</div>
+<p class="text-white/80 text-lg font-bold leading-tight group-hover:text-white transition-colors">Surah An-Nas</p>
+<p class="text-[#92c9a4]/70 text-sm font-normal">Nilai: <span class="text-white font-bold">95/100</span> (Mumtaz)</p>
+</div>
+<button class="flex w-full sm:w-fit items-center justify-center gap-2 rounded-lg h-9 px-4 border border-[#326744] text-[#92c9a4] hover:text-white hover:border-primary hover:bg-[#23482f] transition-all text-sm font-medium">
+<span class="material-symbols-outlined text-[18px]">comment</span>
+<span>Lihat Feedback</span>
+</button>
+</div>
+<div class="w-full sm:w-32 h-32 sm:h-auto bg-center bg-no-repeat bg-cover rounded-lg shrink-0 opacity-50 group-hover:opacity-100 transition-opacity" data-alt="Minimalist islamic architecture archway silhouette" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAMmcOpzWQtkBXqq18iea-7DuH2VFarii9-owZNpmoGu2Vo8UT8yILLyPkdYO-4F7Gy1s9So8UXmKR6P0vNQUVeH3H99S0gkgcXh9GXSraf8abF3kMvCelPbNMMTsBY5f3ou-1_y-YbilUYMACL8Zv3k7i9V6b_9lxGWXF5tMisLRXr1zRKO-HAMYyP6u_yu7TOmN1Q7IclLtnxZ_9Y60uiuMQy1WhCy5oaCgYU-A_lC4oRCf_UMzqKzSBfyMjvcLV2gpzG_JLExIM");'>
+</div>
+</div>
+<!-- Empty Space at bottom for scrolling above nav -->
+<div class="h-4"></div>
+</main>
+<!-- Bottom Navigation (iOS Style) -->
+<nav class="fixed bottom-0 left-0 w-full bg-[#112217]/90 backdrop-blur-lg border-t border-[#326744]/30 pb-safe pt-2 z-50">
+<div class="flex justify-around items-center h-16 max-w-lg mx-auto">
+<a class="flex flex-col items-center justify-center gap-1 w-16 text-[#92c9a4] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-medium">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 w-16 text-primary drop-shadow-[0_0_8px_rgba(19,236,91,0.5)]" href="#">
+<span class="material-symbols-outlined text-2xl fill-1">assignment</span>
+<span class="text-[10px] font-medium">Tugas</span>
+</a>
+<div class="relative -top-6">
+<button class="flex items-center justify-center size-14 rounded-full bg-primary text-background-dark shadow-[0_0_15px_rgba(19,236,91,0.4)] hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">book_2</span>
+</button>
+</div>
+<a class="flex flex-col items-center justify-center gap-1 w-16 text-[#92c9a4] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">leaderboard</span>
+<span class="text-[10px] font-medium">Peringkat</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 w-16 text-[#92c9a4] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</div>
+</nav>
+</div>
+<style>
+        /* Custom scrollbar to match dark theme */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #102216; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #23482f; 
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #326744; 
+        }
+        
+        /* Safe area padding for iPhones with notch/island */
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 20px);
+        }
+        
+        /* Material Symbols Fill class */
+        .material-symbols-outlined.fill-1 {
+          font-variation-settings:
+          'FILL' 1,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+</body></html>

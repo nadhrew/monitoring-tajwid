@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Halaqoh Details Santri Screen</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19e627",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112112",
+                        "surface-dark": "#1a2c1b", // Slightly lighter for cards
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem", // rounded-md (~6px)
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    backgroundImage: {
+                        'islamic-pattern': "radial-gradient(circle at 50% 0, rgba(25, 230, 39, 0.1), transparent 40%)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for clean look */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #112112; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2a402b; 
+            border-radius: 2px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white antialiased overflow-hidden">
+<!-- Mobile Container -->
+<div class="relative flex h-screen w-full flex-col mx-auto max-w-md bg-background-light dark:bg-background-dark shadow-xl overflow-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center justify-between px-4 py-3 bg-background-light dark:bg-background-dark z-10 sticky top-0">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-gray-900 dark:text-white" style="font-size: 24px;">arrow_back</span>
+</button>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Detail Halaqoh</h2>
+</header>
+<!-- Main Content (Scrollable) -->
+<main class="flex-1 overflow-y-auto pb-6 relative">
+<!-- Decorative Background Glow -->
+<div class="absolute top-0 left-0 w-full h-64 bg-islamic-pattern pointer-events-none z-0"></div>
+<!-- Halaqoh Info Card -->
+<div class="px-4 py-2 relative z-10">
+<div class="w-full rounded-2xl bg-white dark:bg-surface-dark p-5 shadow-sm border border-gray-100 dark:border-white/5 flex flex-col items-center gap-4">
+<!-- Halaqoh Image/Icon -->
+<div class="relative group">
+<div class="w-24 h-24 rounded-full overflow-hidden border-2 border-primary/30 p-1">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="Abstract islamic geometric pattern in green and gold" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0z38mQlBQanggPfhKbpxzVBA8zI8PMovDYV3fhvKp5qKmUsR0RlzOoNNUktww94K_ihbrKxWxk06wSEPrFDMPpGCxlEMM9so21VG0q8m6aJEMEAjHOT7nMEJ6bd_tlA2pWHotzEGcTdDi1AI94SUl5nFj1lwbxZqvnd87sh-n0Eno6r6opqVdcI5_beAqcNCytrOeHTtyv_OTSn_P9YjNSuOFetUkTZspcuO3HeRbHHtbuiCX99VssFSYE9YbGKf1w38N8Q0bvT0");'>
+</div>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-black rounded-full p-1 border-4 border-white dark:border-surface-dark">
+<span class="material-symbols-outlined text-[16px] font-bold block">verified</span>
+</div>
+</div>
+<!-- Details -->
+<div class="text-center space-y-1">
+<h1 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Halaqoh Tajwid Dasar</h1>
+<p class="text-sm text-gray-500 dark:text-gray-400">Setiap Senin &amp; Kamis • 16:00 WIB</p>
+</div>
+<!-- Stats / Chips -->
+<div class="flex items-center justify-center gap-3 w-full pt-2">
+<!-- Guru Chip -->
+<div class="flex items-center gap-2 bg-gray-100 dark:bg-white/5 rounded-full pl-1 pr-3 py-1 border border-gray-200 dark:border-white/5">
+<div class="w-6 h-6 rounded-full bg-cover bg-center" data-alt="Portrait of Ustadz Ahmad smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCqsMgm_8-fPT_XV5qPaXP_ztLfzL4bpCGQkCaatbOrYh_WLDfrv2bDpVc_P1KU4Z6Letmn29Cn4YMan45eAKlKtvMF1mHfeKKYApgI0cWnUQ_cxMFlp_vNwl55SCCrPEv0aIgPFANLp8DD9OEJUcelT9xhcuRJkCfahObQalV5dCD4vZU5CP72sJhLWL8AyAk1kds1-gqm3Pv7U0P03YthAQmovqcFQ9zOioesqieTsTbwDZa8kBDZ1pawkcpRhslw6BAjbrVZJ8c");'>
+</div>
+<span class="text-xs font-medium text-gray-700 dark:text-gray-300">Ustadz Ahmad</span>
+</div>
+<!-- Members Chip -->
+<div class="flex items-center gap-1.5 bg-gray-100 dark:bg-white/5 rounded-full px-3 py-1 border border-gray-200 dark:border-white/5">
+<span class="material-symbols-outlined text-primary text-[16px]">groups</span>
+<span class="text-xs font-medium text-gray-700 dark:text-gray-300">12 Anggota</span>
+</div>
+</div>
+<!-- Quick Actions Row (Optional based on plan) -->
+<div class="grid grid-cols-2 gap-3 w-full mt-2">
+<button class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-primary/10 hover:bg-primary/20 text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span class="text-sm font-semibold">Jadwal</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-primary/10 hover:bg-primary/20 text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span class="text-sm font-semibold">Diskusi</span>
+</button>
+</div>
+</div>
+</div>
+<div class="h-4"></div>
+<!-- Members Section Header -->
+<div class="flex items-center justify-between px-5 pb-2 pt-2">
+<h3 class="text-base font-bold text-gray-900 dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">diversity_3</span>
+                    Teman Belajar
+                </h3>
+<span class="text-xs font-medium text-primary cursor-pointer hover:underline">Lihat Semua</span>
+</div>
+<!-- Members List -->
+<div class="flex flex-col">
+<!-- List Item 1 (You) -->
+<div class="group flex items-center gap-4 px-5 py-3 hover:bg-black/5 dark:hover:bg-white/5 transition-colors cursor-pointer border-l-4 border-transparent hover:border-primary">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-white/10" data-alt="Portrait of a young male student" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_TsnQM23-_ILlXTq6zke1dEDlazB7ByCS9sBiBVlr-XvmO3TtmWKBlq5hcmibMGByUCVgg8StuHggMzfurfOKvi8uKJQMBKCctW_-OeeT6908olRfOT8vGfinHdOxY5RpwTThX8URnqX5lPICJO6Vvjpv7TvRowpenyLjNbNmkRmX-MY_XEUBro74G2ql7CUtVZ9PqSfBLJCMXMjnKCiB0UXkzOG1b7cFhmMtLX1ERf_dUEdYLyKUiXEDkEmZBctxgWFT3DIGFRg");'>
+</div>
+<div class="absolute bottom-0 right-0 h-3 w-3 bg-primary rounded-full border-2 border-white dark:border-background-dark"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2">
+<p class="text-sm font-semibold text-gray-900 dark:text-white truncate">Anda (Hasan)</p>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-primary/20 text-primary">SANTRI</span>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 truncate">Sedang mempelajari Al-Fatihah</p>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-xs font-medium text-primary">Juz 30</p>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="group flex items-center gap-4 px-5 py-3 hover:bg-black/5 dark:hover:bg-white/5 transition-colors cursor-pointer border-l-4 border-transparent hover:border-primary">
+<div class="shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-white/10" data-alt="Portrait of Abdullah" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-Hg0UqPIRYsB_Ar8bCmMrJkxWme13QEQeJ5rMbwp9VVGdD0oyhM_a-Wy8SEQgZK2NjRg4YEQQqB8f0OB-DR7l0xG7ejweNAk1Gt67QeEGXT17nl2QkYefSs2zhqq0iomeWzsaOpbdRp57keEQT28mP17PcHTTHPvbU0HI3SkruPDyKWlw_kl4G0b8hhI90bBTWM4I3PcDUeSvAiYV-HbdyddErJsSHUYe7vKL7RtxrAXKxDm5HC_EKiRA-Sdjh1zyUbNWMDhnomE");'>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-semibold text-gray-900 dark:text-white truncate">Abdullah Pratama</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 truncate">Online 5 menit yang lalu</p>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-xs font-medium text-gray-400">Juz 29</p>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="group flex items-center gap-4 px-5 py-3 hover:bg-black/5 dark:hover:bg-white/5 transition-colors cursor-pointer border-l-4 border-transparent hover:border-primary">
+<div class="shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-white/10" data-alt="Portrait of Fulan bin Fulan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2HgghUGfBwI4ka3AOgePypPbxk8Y-cuCXM1CyePQ3CLN1ndVgFEPl9xS6qtSfevM6QztB8-DcZZ74HKK5ppBfLzjf4fqP2ROxEif1fBVoUXApBR55z76othniBbbnz1vyH2jDs3uCx4H5GkyZDAOzHPFXgLEDtCHiWNrWKMBDmkapbEuzocOYOogvpHNyDB9xN-83x6CgJG0AQCe8vrK8qAuyu8-Wl9kpH4IzUs9iIH0i1rJqc3o-3gAyxLrbY97nZfG0T7oPVqo");'>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-semibold text-gray-900 dark:text-white truncate">Fulan bin Fulan</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 truncate">Online 1 jam yang lalu</p>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-xs font-medium text-gray-400">Juz 30</p>
+</div>
+</div>
+<!-- List Item 4 -->
+<div class="group flex items-center gap-4 px-5 py-3 hover:bg-black/5 dark:hover:bg-white/5 transition-colors cursor-pointer border-l-4 border-transparent hover:border-primary">
+<div class="shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border border-gray-200 dark:border-white/10" data-alt="Portrait of Rizky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDX9HZnRpO4g-95al0yogT7KorChSd4Yx3S_mEQH5-fAt2eIGuiVJ3pKt1qLWdRxPOwN0wGGRocVKFxMY9D49sX_YNN-Ght_bIfUMVid0anl4WP7MaLKdEC86BfyYTj3qT4SYoysOFgY3zIZubc9HzCCjfqybIROm-Aexsdp3YLykEaF1YTeZj8nfJMIbhPo39D2BXencIo1ihjKp3J8rErrr04sAH3htlwNY2KHOhzkJ9qzePfs3VLRtQxOxhyZ1iWLaBwajp79X0");'>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-semibold text-gray-900 dark:text-white truncate">Rizky Ramadhan</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 truncate">Belum hadir</p>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-xs font-medium text-gray-400">Juz 28</p>
+</div>
+</div>
+<!-- List Item 5 (Placeholder) -->
+<div class="group flex items-center gap-4 px-5 py-3 hover:bg-black/5 dark:hover:bg-white/5 transition-colors cursor-pointer border-l-4 border-transparent hover:border-primary">
+<div class="shrink-0 flex items-center justify-center bg-gray-200 dark:bg-white/10 rounded-full h-12 w-12 text-gray-500 dark:text-gray-400 font-bold">
+                        MA
+                    </div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-semibold text-gray-900 dark:text-white truncate">Muhammad Ali</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 truncate">Online 2 jam yang lalu</p>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<p class="text-xs font-medium text-gray-400">Juz 30</p>
+</div>
+</div>
+</div>
+<!-- Spacer for bottom button -->
+<div class="h-24"></div>
+</main>
+<!-- Footer Action -->
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark dark:to-transparent z-20">
+<button class="w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl border border-red-500/30 dark:border-red-500/50 bg-red-500/5 dark:bg-red-500/10 text-red-600 dark:text-red-400 hover:bg-red-500/10 dark:hover:bg-red-500/20 active:scale-[0.98] transition-all font-semibold text-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+                Keluar Halaqoh
+            </button>
+</div>
+</div>
+</body></html>
